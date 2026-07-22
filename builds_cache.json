@@ -1,0 +1,4763 @@
+{
+    "1": {
+        "early": [
+            "branches",
+            "quelling_blade",
+            "tango",
+            "circlet",
+            "magic_stick",
+            "boots",
+            "ring_of_health",
+            "power_treads"
+        ],
+        "mid": [
+            "yasha",
+            "bfury",
+            "manta",
+            "pers",
+            "basher"
+        ],
+        "late": [
+            "butterfly",
+            "sange",
+            "abyssal_blade",
+            "skadi",
+            "black_king_bar"
+        ],
+        "extensions": [
+            "ultimate_scepter",
+            "monkey_king_bar",
+            "diffusal_blade",
+            "satanic",
+            "sphere",
+            "moon_shard",
+            "travel_boots",
+            "travel_boots_2",
+            "ultimate_scepter_2",
+            "disperser"
+        ]
+    },
+    "2": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "ring_of_protection",
+            "tango",
+            "faerie_fire",
+            "boots",
+            "chainmail",
+            "phase_boots"
+        ],
+        "mid": [
+            "blink",
+            "blade_mail",
+            "aghanims_shard",
+            "black_king_bar",
+            "spirit_vessel"
+        ],
+        "late": [
+            "shivas_guard",
+            "lotus_orb",
+            "soul_booster",
+            "octarine_core",
+            "kaya"
+        ],
+        "extensions": [
+            "travel_boots",
+            "cyclone",
+            "pipe",
+            "heart",
+            "sange",
+            "force_staff",
+            "ultimate_scepter",
+            "kaya_and_sange",
+            "manta",
+            "invis_sword"
+        ]
+    },
+    "3": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "smoke_of_deceit",
+            "boots",
+            "arcane_boots",
+            "tranquil_boots"
+        ],
+        "mid": [
+            "aether_lens",
+            "glimmer_cape",
+            "blink",
+            "pavise",
+            "solar_crest"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "force_staff",
+            "black_king_bar",
+            "guardian_greaves",
+            "aeon_disk"
+        ],
+        "extensions": [
+            "essence_distiller",
+            "travel_boots",
+            "vladmir",
+            "pipe",
+            "lotus_orb",
+            "crimson_guard",
+            "kaya",
+            "boots_of_bearing",
+            "mekansm",
+            "cyclone"
+        ]
+    },
+    "4": {
+        "early": [
+            "branches",
+            "quelling_blade",
+            "tango",
+            "magic_stick",
+            "circlet",
+            "boots",
+            "chainmail",
+            "phase_boots"
+        ],
+        "mid": [
+            "maelstrom",
+            "mjollnir",
+            "black_king_bar",
+            "yasha",
+            "aghanims_shard"
+        ],
+        "late": [
+            "sange",
+            "basher",
+            "butterfly",
+            "ultimate_scepter",
+            "blink"
+        ],
+        "extensions": [
+            "sange_and_yasha",
+            "manta",
+            "abyssal_blade",
+            "radiance",
+            "swift_blink",
+            "bfury",
+            "skadi",
+            "monkey_king_bar",
+            "diffusal_blade",
+            "blade_mail"
+        ]
+    },
+    "5": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_dispenser",
+            "blood_grenade",
+            "enchanted_mango",
+            "boots",
+            "tranquil_boots",
+            "soul_ring"
+        ],
+        "mid": [
+            "aghanims_shard",
+            "blink",
+            "glimmer_cape",
+            "ancient_janggo",
+            "force_staff"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "black_king_bar",
+            "solar_crest",
+            "holy_locket",
+            "boots_of_bearing"
+        ],
+        "extensions": [
+            "pavise",
+            "cyclone",
+            "aether_lens",
+            "arcane_boots",
+            "lotus_orb",
+            "aeon_disk",
+            "wind_waker",
+            "essence_distiller"
+        ]
+    },
+    "6": {
+        "early": [
+            "branches",
+            "faerie_fire",
+            "magic_wand",
+            "ward_observer",
+            "boots",
+            "power_treads",
+            "falcon_blade"
+        ],
+        "mid": [
+            "dragon_lance",
+            "yasha",
+            "force_staff",
+            "hurricane_pike",
+            "manta"
+        ],
+        "late": [
+            "black_king_bar",
+            "lesser_crit",
+            "invis_sword",
+            "butterfly",
+            "silver_edge"
+        ],
+        "extensions": [
+            "ultimate_scepter",
+            "greater_crit",
+            "satanic",
+            "ultimate_scepter_2",
+            "blink",
+            "swift_blink",
+            "sphere",
+            "rapier",
+            "moon_shard",
+            "aghanims_shard"
+        ]
+    },
+    "7": {
+        "early": [
+            "branches",
+            "tango",
+            "gauntlets",
+            "circlet",
+            "ward_observer",
+            "boots",
+            "bracer",
+            "power_treads"
+        ],
+        "mid": [
+            "blink",
+            "aghanims_shard",
+            "kaya",
+            "ultimate_scepter",
+            "yasha"
+        ],
+        "late": [
+            "yasha_and_kaya",
+            "refresher",
+            "cyclone",
+            "lesser_crit",
+            "black_king_bar"
+        ],
+        "extensions": [
+            "arcane_boots",
+            "greater_crit",
+            "soul_booster",
+            "octarine_core",
+            "force_staff",
+            "invis_sword",
+            "aether_lens",
+            "glimmer_cape",
+            "wind_waker",
+            "shivas_guard"
+        ]
+    },
+    "8": {
+        "early": [
+            "branches",
+            "quelling_blade",
+            "tango",
+            "magic_stick",
+            "faerie_fire",
+            "boots",
+            "power_treads",
+            "ring_of_health"
+        ],
+        "mid": [
+            "yasha",
+            "bfury",
+            "manta",
+            "pers",
+            "butterfly"
+        ],
+        "late": [
+            "blink",
+            "ultimate_scepter",
+            "monkey_king_bar",
+            "ultimate_scepter_2",
+            "basher"
+        ],
+        "extensions": [
+            "sange",
+            "sange_and_yasha",
+            "skadi",
+            "diffusal_blade",
+            "abyssal_blade",
+            "swift_blink",
+            "maelstrom",
+            "mjollnir",
+            "black_king_bar",
+            "sphere"
+        ]
+    },
+    "9": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "faerie_fire",
+            "ward_dispenser",
+            "boots",
+            "urn_of_shadows",
+            "power_treads"
+        ],
+        "mid": [
+            "arcane_boots",
+            "essence_distiller",
+            "cyclone",
+            "mekansm",
+            "spirit_vessel"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "guardian_greaves",
+            "wind_waker",
+            "black_king_bar",
+            "force_staff"
+        ],
+        "extensions": [
+            "maelstrom",
+            "rod_of_atos",
+            "blink",
+            "vladmir",
+            "mjollnir",
+            "solar_crest",
+            "dragon_lance",
+            "glimmer_cape",
+            "specialists_array",
+            "pavise"
+        ]
+    },
+    "10": {
+        "early": [
+            "branches",
+            "magic_wand",
+            "faerie_fire",
+            "ward_observer",
+            "boots",
+            "power_treads",
+            "lifesteal"
+        ],
+        "mid": [
+            "yasha",
+            "manta",
+            "vladmir",
+            "dragon_lance",
+            "butterfly"
+        ],
+        "late": [
+            "black_king_bar",
+            "skadi",
+            "hydras_breath",
+            "lesser_crit",
+            "specialists_array"
+        ],
+        "extensions": [
+            "invis_sword",
+            "force_staff",
+            "sphere",
+            "greater_crit",
+            "satanic",
+            "silver_edge",
+            "hurricane_pike",
+            "pers",
+            "blink",
+            "monkey_king_bar"
+        ]
+    },
+    "11": {
+        "early": [
+            "faerie_fire",
+            "branches",
+            "magic_wand",
+            "ward_observer",
+            "boots",
+            "power_treads",
+            "falcon_blade"
+        ],
+        "mid": [
+            "dragon_lance",
+            "yasha",
+            "force_staff",
+            "manta",
+            "mask_of_madness"
+        ],
+        "late": [
+            "lesser_crit",
+            "greater_crit",
+            "black_king_bar",
+            "satanic",
+            "silver_edge"
+        ],
+        "extensions": [
+            "hurricane_pike",
+            "invis_sword",
+            "blink",
+            "kaya",
+            "yasha_and_kaya",
+            "monkey_king_bar",
+            "butterfly",
+            "swift_blink",
+            "sphere",
+            "ultimate_scepter"
+        ]
+    },
+    "12": {
+        "early": [
+            "branches",
+            "tango",
+            "quelling_blade",
+            "circlet",
+            "magic_stick",
+            "boots",
+            "power_treads",
+            "blade_of_alacrity"
+        ],
+        "mid": [
+            "manta",
+            "ultimate_scepter",
+            "yasha",
+            "oblivion_staff",
+            "diffusal_blade"
+        ],
+        "late": [
+            "skadi",
+            "orchid",
+            "bloodthorn",
+            "heart",
+            "butterfly"
+        ],
+        "extensions": [
+            "ultimate_scepter_2",
+            "basher",
+            "sange",
+            "abyssal_blade",
+            "phylactery",
+            "aghanims_shard",
+            "disperser",
+            "lesser_crit",
+            "nullifier",
+            "moon_shard"
+        ]
+    },
+    "13": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_observer",
+            "faerie_fire",
+            "circlet",
+            "bottle",
+            "boots",
+            "power_treads"
+        ],
+        "mid": [
+            "witch_blade",
+            "oblivion_staff",
+            "blink",
+            "aghanims_shard",
+            "devastator"
+        ],
+        "late": [
+            "octarine_core",
+            "soul_booster",
+            "black_king_bar",
+            "overwhelming_blink",
+            "aeon_disk"
+        ],
+        "extensions": [
+            "shivas_guard",
+            "ultimate_scepter",
+            "sphere",
+            "dagon",
+            "ultimate_scepter_2",
+            "cyclone",
+            "rapier",
+            "force_staff",
+            "nullifier",
+            "refresher"
+        ]
+    },
+    "14": {
+        "early": [
+            "branches",
+            "tango",
+            "gauntlets",
+            "ward_dispenser",
+            "blood_grenade",
+            "boots",
+            "tranquil_boots",
+            "bracer"
+        ],
+        "mid": [
+            "blink",
+            "aether_lens",
+            "ultimate_scepter",
+            "aghanims_shard",
+            "phase_boots"
+        ],
+        "late": [
+            "black_king_bar",
+            "shivas_guard",
+            "cyclone",
+            "blade_mail",
+            "soul_booster"
+        ],
+        "extensions": [
+            "consecrated_wraps",
+            "glimmer_cape",
+            "force_staff",
+            "heart",
+            "lotus_orb",
+            "travel_boots",
+            "overwhelming_blink",
+            "crellas_crozier",
+            "spirit_vessel",
+            "pipe"
+        ]
+    },
+    "15": {
+        "early": [
+            "branches",
+            "tango",
+            "circlet",
+            "magic_stick",
+            "faerie_fire",
+            "boots",
+            "power_treads",
+            "wraith_band"
+        ],
+        "mid": [
+            "yasha",
+            "manta",
+            "black_king_bar",
+            "sange",
+            "sange_and_yasha"
+        ],
+        "late": [
+            "satanic",
+            "blink",
+            "butterfly",
+            "nullifier",
+            "ultimate_scepter"
+        ],
+        "extensions": [
+            "maelstrom",
+            "mjollnir",
+            "mage_slayer",
+            "consecrated_wraps",
+            "pers",
+            "aghanims_shard",
+            "assault",
+            "sphere",
+            "blade_mail",
+            "falcon_blade"
+        ]
+    },
+    "16": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_observer",
+            "circlet",
+            "quelling_blade",
+            "boots",
+            "bottle",
+            "chainmail"
+        ],
+        "mid": [
+            "blink",
+            "ultimate_scepter",
+            "aghanims_shard",
+            "veil_of_discord",
+            "black_king_bar"
+        ],
+        "late": [
+            "lesser_crit",
+            "shivas_guard",
+            "soul_booster",
+            "greater_crit",
+            "bloodstone"
+        ],
+        "extensions": [
+            "basher",
+            "refresher",
+            "cyclone",
+            "phase_boots",
+            "sange",
+            "abyssal_blade",
+            "ultimate_scepter_2",
+            "wind_waker",
+            "power_treads",
+            "octarine_core"
+        ]
+    },
+    "17": {
+        "early": [
+            "branches",
+            "tango",
+            "faerie_fire",
+            "ward_observer",
+            "mantle",
+            "boots",
+            "bottle",
+            "soul_ring"
+        ],
+        "mid": [
+            "kaya",
+            "sange",
+            "kaya_and_sange",
+            "oblivion_staff",
+            "black_king_bar"
+        ],
+        "late": [
+            "witch_blade",
+            "devastator",
+            "ultimate_scepter",
+            "sheepstick",
+            "orchid"
+        ],
+        "extensions": [
+            "power_treads",
+            "mekansm",
+            "guardian_greaves",
+            "sphere",
+            "manta",
+            "yasha",
+            "yasha_and_kaya",
+            "shivas_guard",
+            "pers",
+            "bloodthorn"
+        ]
+    },
+    "18": {
+        "early": [
+            "branches",
+            "tango",
+            "quelling_blade",
+            "magic_stick",
+            "gauntlets",
+            "boots",
+            "power_treads",
+            "lifesteal"
+        ],
+        "mid": [
+            "echo_sabre",
+            "blink",
+            "lesser_crit",
+            "mask_of_madness",
+            "black_king_bar"
+        ],
+        "late": [
+            "greater_crit",
+            "harpoon",
+            "satanic",
+            "swift_blink",
+            "monkey_king_bar"
+        ],
+        "extensions": [
+            "ultimate_scepter",
+            "invis_sword",
+            "sange",
+            "silver_edge",
+            "sange_and_yasha",
+            "yasha",
+            "travel_boots",
+            "assault",
+            "moon_shard",
+            "aghanims_shard"
+        ]
+    },
+    "19": {
+        "early": [
+            "branches",
+            "tango",
+            "faerie_fire",
+            "magic_stick",
+            "quelling_blade",
+            "boots",
+            "power_treads",
+            "ogre_axe"
+        ],
+        "mid": [
+            "echo_sabre",
+            "invis_sword",
+            "blink",
+            "silver_edge",
+            "black_king_bar"
+        ],
+        "late": [
+            "harpoon",
+            "lesser_crit",
+            "greater_crit",
+            "assault",
+            "swift_blink"
+        ],
+        "extensions": [
+            "ultimate_scepter",
+            "satanic",
+            "yasha",
+            "aghanims_shard",
+            "monkey_king_bar",
+            "force_staff",
+            "cyclone",
+            "sange_and_yasha",
+            "sange",
+            "moon_shard"
+        ]
+    },
+    "20": {
+        "early": [
+            "branches",
+            "tango",
+            "circlet",
+            "magic_stick",
+            "faerie_fire",
+            "boots",
+            "power_treads",
+            "wraith_band"
+        ],
+        "mid": [
+            "specialists_array",
+            "ultimate_scepter",
+            "yasha",
+            "ancient_janggo",
+            "dragon_lance"
+        ],
+        "late": [
+            "manta",
+            "hydras_breath",
+            "butterfly",
+            "lesser_crit",
+            "greater_crit"
+        ],
+        "extensions": [
+            "solar_crest",
+            "vladmir",
+            "pavise",
+            "glimmer_cape",
+            "force_staff",
+            "black_king_bar",
+            "monkey_king_bar",
+            "aether_lens",
+            "ultimate_scepter_2",
+            "boots_of_bearing"
+        ]
+    },
+    "21": {
+        "early": [
+            "branches",
+            "circlet",
+            "tango",
+            "faerie_fire",
+            "ward_dispenser",
+            "boots",
+            "power_treads",
+            "null_talisman"
+        ],
+        "mid": [
+            "maelstrom",
+            "mjollnir",
+            "dragon_lance",
+            "blink",
+            "black_king_bar"
+        ],
+        "late": [
+            "lesser_crit",
+            "greater_crit",
+            "force_staff",
+            "hurricane_pike",
+            "satanic"
+        ],
+        "extensions": [
+            "essence_distiller",
+            "specialists_array",
+            "spirit_vessel",
+            "hydras_breath",
+            "arcane_boots",
+            "ultimate_scepter",
+            "sphere",
+            "cyclone",
+            "ultimate_scepter_2",
+            "glimmer_cape"
+        ]
+    },
+    "22": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_observer",
+            "faerie_fire",
+            "enchanted_mango",
+            "boots",
+            "arcane_boots",
+            "bottle"
+        ],
+        "mid": [
+            "kaya",
+            "ultimate_scepter",
+            "aghanims_shard",
+            "sange",
+            "kaya_and_sange"
+        ],
+        "late": [
+            "refresher",
+            "rapier",
+            "soul_booster",
+            "octarine_core",
+            "yasha"
+        ],
+        "extensions": [
+            "yasha_and_kaya",
+            "ultimate_scepter_2",
+            "black_king_bar",
+            "aeon_disk",
+            "blink",
+            "travel_boots",
+            "phylactery",
+            "sheepstick",
+            "travel_boots_2",
+            "aether_lens"
+        ]
+    },
+    "23": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "circlet",
+            "quelling_blade",
+            "bracer",
+            "boots",
+            "chainmail"
+        ],
+        "mid": [
+            "ultimate_scepter",
+            "aghanims_shard",
+            "blade_mail",
+            "radiance",
+            "black_king_bar"
+        ],
+        "late": [
+            "shivas_guard",
+            "greater_crit",
+            "lesser_crit",
+            "silver_edge",
+            "sange_and_yasha"
+        ],
+        "extensions": [
+            "invis_sword",
+            "sange",
+            "yasha",
+            "soul_booster",
+            "orchid",
+            "assault",
+            "oblivion_staff",
+            "sheepstick",
+            "octarine_core",
+            "spirit_vessel"
+        ]
+    },
+    "25": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_observer",
+            "circlet",
+            "mantle",
+            "null_talisman",
+            "boots",
+            "bottle"
+        ],
+        "mid": [
+            "travel_boots",
+            "ultimate_scepter",
+            "yasha",
+            "yasha_and_kaya",
+            "kaya"
+        ],
+        "late": [
+            "black_king_bar",
+            "blink",
+            "ethereal_blade",
+            "travel_boots_2",
+            "greater_crit"
+        ],
+        "extensions": [
+            "invis_sword",
+            "maelstrom",
+            "lesser_crit",
+            "dragon_lance",
+            "force_staff",
+            "silver_edge",
+            "hurricane_pike",
+            "mjollnir",
+            "aghanims_shard",
+            "satanic"
+        ]
+    },
+    "26": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "faerie_fire",
+            "ward_dispenser",
+            "boots",
+            "tranquil_boots",
+            "bracer"
+        ],
+        "mid": [
+            "blink",
+            "force_staff",
+            "aether_lens",
+            "glimmer_cape",
+            "power_treads"
+        ],
+        "late": [
+            "aeon_disk",
+            "invis_sword",
+            "black_king_bar",
+            "travel_boots",
+            "cyclone"
+        ],
+        "extensions": [
+            "ultimate_scepter",
+            "lotus_orb",
+            "echo_sabre",
+            "aghanims_shard",
+            "satanic",
+            "ethereal_blade",
+            "solar_crest",
+            "crimson_guard",
+            "silver_edge",
+            "swift_blink"
+        ]
+    },
+    "27": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "magic_stick",
+            "boots",
+            "tranquil_boots",
+            "arcane_boots"
+        ],
+        "mid": [
+            "blink",
+            "aether_lens",
+            "glimmer_cape",
+            "aghanims_shard",
+            "force_staff"
+        ],
+        "late": [
+            "black_king_bar",
+            "cyclone",
+            "ultimate_scepter",
+            "refresher",
+            "aeon_disk"
+        ],
+        "extensions": []
+    },
+    "28": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "circlet",
+            "ward_observer",
+            "boots",
+            "power_treads",
+            "bracer"
+        ],
+        "mid": [
+            "blink",
+            "aghanims_shard",
+            "black_king_bar",
+            "echo_sabre",
+            "orchid"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "nullifier",
+            "assault",
+            "harpoon",
+            "cyclone"
+        ],
+        "extensions": [
+            "travel_boots",
+            "lotus_orb",
+            "ultimate_scepter_2",
+            "overwhelming_blink",
+            "sphere",
+            "wind_waker",
+            "soul_booster",
+            "octarine_core",
+            "oblivion_staff",
+            "pipe"
+        ]
+    },
+    "29": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "quelling_blade",
+            "circlet",
+            "boots",
+            "bracer",
+            "chainmail"
+        ],
+        "mid": [
+            "blink",
+            "aghanims_shard",
+            "ultimate_scepter",
+            "consecrated_wraps",
+            "vladmir"
+        ],
+        "late": [
+            "shivas_guard",
+            "black_king_bar",
+            "refresher",
+            "sheepstick",
+            "cyclone"
+        ],
+        "extensions": [
+            "mage_slayer",
+            "phase_boots",
+            "pers",
+            "pipe",
+            "blade_mail",
+            "soul_booster",
+            "ultimate_scepter_2",
+            "travel_boots",
+            "lotus_orb",
+            "octarine_core"
+        ]
+    },
+    "30": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "magic_stick",
+            "boots",
+            "arcane_boots",
+            "urn_of_shadows"
+        ],
+        "mid": [
+            "glimmer_cape",
+            "aghanims_shard",
+            "pavise",
+            "blink",
+            "solar_crest"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "force_staff",
+            "guardian_greaves",
+            "black_king_bar",
+            "aether_lens"
+        ],
+        "extensions": [
+            "spirit_vessel",
+            "holy_locket",
+            "cyclone",
+            "aeon_disk",
+            "essence_distiller",
+            "lotus_orb",
+            "travel_boots",
+            "pipe",
+            "ultimate_scepter_2",
+            "mekansm"
+        ]
+    },
+    "31": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "smoke_of_deceit",
+            "boots",
+            "tranquil_boots",
+            "arcane_boots"
+        ],
+        "mid": [
+            "aghanims_shard",
+            "glimmer_cape",
+            "blink",
+            "force_staff",
+            "pavise"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "solar_crest",
+            "aeon_disk",
+            "refresher",
+            "vladmir"
+        ],
+        "extensions": [
+            "black_king_bar",
+            "aether_lens",
+            "lotus_orb",
+            "ultimate_scepter_2",
+            "boots_of_bearing",
+            "ancient_janggo",
+            "pipe",
+            "sphere",
+            "guardian_greaves",
+            "essence_distiller"
+        ]
+    },
+    "32": {
+        "early": [
+            "branches",
+            "tango",
+            "quelling_blade",
+            "circlet",
+            "ward_observer",
+            "boots",
+            "power_treads",
+            "wraith_band"
+        ],
+        "mid": [
+            "diffusal_blade",
+            "yasha",
+            "manta",
+            "aghanims_shard",
+            "pers"
+        ],
+        "late": [
+            "disperser",
+            "basher",
+            "black_king_bar",
+            "lesser_crit",
+            "butterfly"
+        ],
+        "extensions": [
+            "ultimate_scepter",
+            "bfury",
+            "phylactery",
+            "sange",
+            "greater_crit",
+            "skadi",
+            "nullifier",
+            "sphere",
+            "soul_booster",
+            "sange_and_yasha"
+        ]
+    },
+    "33": {
+        "early": [
+            "branches",
+            "tango",
+            "magic_stick",
+            "faerie_fire",
+            "circlet",
+            "boots",
+            "ancient_janggo",
+            "tranquil_boots"
+        ],
+        "mid": [
+            "blink",
+            "aghanims_shard",
+            "black_king_bar",
+            "boots_of_bearing",
+            "hand_of_midas"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "shivas_guard",
+            "soul_booster",
+            "octarine_core",
+            "refresher"
+        ],
+        "extensions": [
+            "sphere",
+            "travel_boots",
+            "pipe",
+            "spirit_vessel",
+            "invis_sword",
+            "helm_of_the_dominator",
+            "vladmir",
+            "ultimate_scepter_2",
+            "travel_boots_2",
+            "aeon_disk"
+        ]
+    },
+    "34": {
+        "early": [
+            "branches",
+            "ward_observer",
+            "tango",
+            "faerie_fire",
+            "circlet",
+            "bottle",
+            "staff_of_wizardry",
+            "kaya"
+        ],
+        "mid": [
+            "blink",
+            "ultimate_scepter",
+            "sange",
+            "kaya_and_sange",
+            "aether_lens"
+        ],
+        "late": [
+            "shivas_guard",
+            "dagon",
+            "black_king_bar",
+            "cyclone",
+            "wind_waker"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "arcane_blink",
+            "sheepstick",
+            "ultimate_scepter_2",
+            "sphere",
+            "overwhelming_blink",
+            "soul_booster",
+            "bloodstone",
+            "ethereal_blade",
+            "meteor_hammer"
+        ]
+    },
+    "35": {
+        "early": [
+            "branches",
+            "slippers",
+            "circlet",
+            "ward_observer",
+            "tango",
+            "wraith_band",
+            "boots",
+            "power_treads"
+        ],
+        "mid": [
+            "dragon_lance",
+            "maelstrom",
+            "force_staff",
+            "mjollnir",
+            "hurricane_pike"
+        ],
+        "late": [
+            "black_king_bar",
+            "lesser_crit",
+            "greater_crit",
+            "silver_edge",
+            "invis_sword"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "specialists_array",
+            "hydras_breath",
+            "mask_of_madness",
+            "ultimate_scepter",
+            "blink",
+            "satanic",
+            "diffusal_blade",
+            "yasha",
+            "monkey_king_bar"
+        ]
+    },
+    "36": {
+        "early": [
+            "branches",
+            "faerie_fire",
+            "circlet",
+            "tango",
+            "magic_stick",
+            "boots",
+            "bracer",
+            "talisman_of_evasion"
+        ],
+        "mid": [
+            "radiance",
+            "aghanims_shard",
+            "travel_boots",
+            "consecrated_wraps",
+            "yasha"
+        ],
+        "late": [
+            "heart",
+            "travel_boots_2",
+            "black_king_bar",
+            "shivas_guard",
+            "ultimate_scepter"
+        ],
+        "extensions": [
+            "manta",
+            "ultimate_scepter_2",
+            "lotus_orb",
+            "pers",
+            "blink",
+            "soul_booster",
+            "cyclone",
+            "overwhelming_blink",
+            "octarine_core",
+            "wind_waker"
+        ]
+    },
+    "37": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "magic_stick",
+            "ward_dispenser",
+            "boots",
+            "arcane_boots",
+            "shadow_amulet"
+        ],
+        "mid": [
+            "glimmer_cape",
+            "aghanims_shard",
+            "pavise",
+            "hand_of_midas",
+            "solar_crest"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "force_staff",
+            "refresher",
+            "blink",
+            "aeon_disk"
+        ],
+        "extensions": [
+            "lotus_orb",
+            "guardian_greaves",
+            "travel_boots",
+            "aether_lens",
+            "mekansm",
+            "cyclone",
+            "holy_locket",
+            "wind_waker",
+            "pers"
+        ]
+    },
+    "38": {
+        "early": [
+            "branches",
+            "tango",
+            "sobi_mask",
+            "magic_stick",
+            "faerie_fire",
+            "boots",
+            "helm_of_iron_will",
+            "helm_of_the_dominator"
+        ],
+        "mid": [
+            "helm_of_the_overlord",
+            "blink",
+            "ultimate_scepter",
+            "black_king_bar",
+            "assault"
+        ],
+        "late": [
+            "nullifier",
+            "travel_boots",
+            "ultimate_scepter_2",
+            "refresher",
+            "sheepstick"
+        ],
+        "extensions": [
+            "pipe",
+            "yasha",
+            "ancient_janggo",
+            "orchid",
+            "arcane_boots",
+            "sphere",
+            "manta",
+            "power_treads",
+            "invis_sword",
+            "diffusal_blade"
+        ]
+    },
+    "39": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_observer",
+            "faerie_fire",
+            "circlet",
+            "boots",
+            "bottle",
+            "power_treads"
+        ],
+        "mid": [
+            "kaya",
+            "ultimate_scepter",
+            "sange",
+            "kaya_and_sange",
+            "aghanims_shard"
+        ],
+        "late": [
+            "soul_booster",
+            "shivas_guard",
+            "black_king_bar",
+            "bloodstone",
+            "octarine_core"
+        ],
+        "extensions": [
+            "veil_of_discord",
+            "pers",
+            "sphere",
+            "lotus_orb",
+            "cyclone",
+            "ultimate_scepter_2",
+            "aeon_disk",
+            "travel_boots",
+            "sheepstick",
+            "refresher"
+        ]
+    },
+    "40": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "faerie_fire",
+            "boots",
+            "urn_of_shadows",
+            "arcane_boots"
+        ],
+        "mid": [
+            "spirit_vessel",
+            "mekansm",
+            "pavise",
+            "guardian_greaves",
+            "glimmer_cape"
+        ],
+        "late": [
+            "force_staff",
+            "blink",
+            "ultimate_scepter",
+            "solar_crest",
+            "pipe"
+        ],
+        "extensions": [
+            "essence_distiller",
+            "lotus_orb",
+            "cyclone",
+            "sheepstick",
+            "soul_booster",
+            "rod_of_atos",
+            "vladmir",
+            "crellas_crozier",
+            "ancient_janggo",
+            "aghanims_shard"
+        ]
+    },
+    "41": {
+        "early": [
+            "branches",
+            "quelling_blade",
+            "tango",
+            "magic_stick",
+            "circlet",
+            "boots",
+            "power_treads",
+            "ring_of_health"
+        ],
+        "mid": [
+            "bfury",
+            "yasha",
+            "pers",
+            "manta",
+            "maelstrom"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "black_king_bar",
+            "butterfly",
+            "sphere",
+            "monkey_king_bar"
+        ],
+        "extensions": [
+            "mjollnir",
+            "mask_of_madness",
+            "skadi",
+            "lesser_crit",
+            "aghanims_shard",
+            "satanic",
+            "sange",
+            "greater_crit",
+            "sange_and_yasha",
+            "ultimate_scepter_2"
+        ]
+    },
+    "42": {
+        "early": [
+            "branches",
+            "quelling_blade",
+            "tango",
+            "gauntlets",
+            "magic_stick",
+            "boots",
+            "chainmail",
+            "phase_boots"
+        ],
+        "mid": [
+            "radiance",
+            "blink",
+            "armlet",
+            "aghanims_shard",
+            "desolator"
+        ],
+        "late": [
+            "black_king_bar",
+            "assault",
+            "bloodthorn",
+            "orchid",
+            "ultimate_scepter"
+        ],
+        "extensions": [
+            "oblivion_staff",
+            "invis_sword",
+            "blade_mail",
+            "echo_sabre",
+            "basher",
+            "sange",
+            "silver_edge",
+            "monkey_king_bar",
+            "nullifier",
+            "ultimate_scepter_2"
+        ]
+    },
+    "43": {
+        "early": [
+            "branches",
+            "tango",
+            "faerie_fire",
+            "circlet",
+            "ward_observer",
+            "boots",
+            "null_talisman",
+            "bottle"
+        ],
+        "mid": [
+            "cyclone",
+            "kaya",
+            "consecrated_wraps",
+            "black_king_bar",
+            "ultimate_scepter"
+        ],
+        "late": [
+            "shivas_guard",
+            "blink",
+            "soul_booster",
+            "kaya_and_sange",
+            "sange"
+        ],
+        "extensions": [
+            "rod_of_atos",
+            "sheepstick",
+            "yasha",
+            "lotus_orb",
+            "travel_boots",
+            "yasha_and_kaya",
+            "witch_blade",
+            "pers",
+            "bloodstone",
+            "guardian_greaves"
+        ]
+    },
+    "44": {
+        "early": [
+            "branches",
+            "quelling_blade",
+            "tango",
+            "magic_stick",
+            "faerie_fire",
+            "boots",
+            "power_treads",
+            "ring_of_health"
+        ],
+        "mid": [
+            "bfury",
+            "desolator",
+            "pers",
+            "black_king_bar",
+            "yasha"
+        ],
+        "late": [
+            "basher",
+            "satanic",
+            "sange",
+            "abyssal_blade",
+            "ultimate_scepter"
+        ],
+        "extensions": [
+            "manta",
+            "rapier",
+            "nullifier",
+            "monkey_king_bar",
+            "aghanims_shard",
+            "diffusal_blade",
+            "ultimate_scepter_2",
+            "disperser",
+            "orchid",
+            "sphere"
+        ]
+    },
+    "45": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_dispenser",
+            "blood_grenade",
+            "magic_stick",
+            "boots",
+            "arcane_boots",
+            "null_talisman"
+        ],
+        "mid": [
+            "glimmer_cape",
+            "aether_lens",
+            "kaya",
+            "aghanims_shard",
+            "blink"
+        ],
+        "late": [
+            "force_staff",
+            "aeon_disk",
+            "cyclone",
+            "ultimate_scepter",
+            "solar_crest"
+        ],
+        "extensions": [
+            "sange",
+            "kaya_and_sange",
+            "guardian_greaves",
+            "dagon",
+            "pavise",
+            "travel_boots",
+            "black_king_bar",
+            "soul_booster",
+            "lotus_orb",
+            "holy_locket"
+        ]
+    },
+    "46": {
+        "early": [
+            "branches",
+            "faerie_fire",
+            "tango",
+            "circlet",
+            "magic_stick",
+            "boots",
+            "power_treads",
+            "falcon_blade"
+        ],
+        "mid": [
+            "desolator",
+            "blink",
+            "dragon_lance",
+            "lesser_crit",
+            "hurricane_pike"
+        ],
+        "late": [
+            "greater_crit",
+            "force_staff",
+            "swift_blink",
+            "black_king_bar",
+            "monkey_king_bar"
+        ],
+        "extensions": [
+            "butterfly",
+            "rapier",
+            "ultimate_scepter",
+            "nullifier",
+            "specialists_array",
+            "hydras_breath",
+            "ultimate_scepter_2",
+            "aghanims_shard",
+            "orchid",
+            "moon_shard"
+        ]
+    },
+    "47": {
+        "early": [
+            "branches",
+            "circlet",
+            "tango",
+            "faerie_fire",
+            "ward_observer",
+            "boots",
+            "power_treads",
+            "bracer"
+        ],
+        "mid": [
+            "dragon_lance",
+            "force_staff",
+            "hurricane_pike",
+            "mage_slayer",
+            "yasha"
+        ],
+        "late": [
+            "black_king_bar",
+            "manta",
+            "skadi",
+            "blink",
+            "butterfly"
+        ],
+        "extensions": [
+            "pers",
+            "ultimate_scepter",
+            "aghanims_shard",
+            "travel_boots",
+            "blade_mail",
+            "assault",
+            "shivas_guard",
+            "sheepstick",
+            "orchid",
+            "monkey_king_bar"
+        ]
+    },
+    "48": {
+        "early": [
+            "branches",
+            "faerie_fire",
+            "magic_wand",
+            "ward_observer",
+            "boots",
+            "power_treads",
+            "lifesteal"
+        ],
+        "mid": [
+            "yasha",
+            "manta",
+            "mask_of_madness",
+            "dragon_lance",
+            "black_king_bar"
+        ],
+        "late": [
+            "butterfly",
+            "satanic",
+            "hurricane_pike",
+            "force_staff",
+            "blink"
+        ],
+        "extensions": [
+            "ultimate_scepter",
+            "invis_sword",
+            "swift_blink",
+            "specialists_array",
+            "hydras_breath",
+            "skadi",
+            "silver_edge",
+            "ultimate_scepter_2",
+            "rapier",
+            "refresher"
+        ]
+    },
+    "49": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "quelling_blade",
+            "tango",
+            "circlet",
+            "boots",
+            "power_treads",
+            "bracer"
+        ],
+        "mid": [
+            "blink",
+            "mask_of_madness",
+            "lesser_crit",
+            "maelstrom",
+            "armlet"
+        ],
+        "late": [
+            "greater_crit",
+            "black_king_bar",
+            "monkey_king_bar",
+            "satanic",
+            "assault"
+        ],
+        "extensions": [
+            "mjollnir",
+            "invis_sword",
+            "yasha",
+            "silver_edge",
+            "sange_and_yasha",
+            "sange",
+            "oblivion_staff",
+            "specialists_array",
+            "pers",
+            "orchid"
+        ]
+    },
+    "50": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "magic_stick",
+            "boots",
+            "arcane_boots",
+            "soul_ring"
+        ],
+        "mid": [
+            "holy_locket",
+            "mekansm",
+            "glimmer_cape",
+            "guardian_greaves",
+            "aghanims_shard"
+        ],
+        "late": [
+            "blink",
+            "aether_lens",
+            "force_staff",
+            "solar_crest",
+            "travel_boots"
+        ],
+        "extensions": [
+            "pavise",
+            "cyclone",
+            "ultimate_scepter",
+            "aeon_disk",
+            "lotus_orb",
+            "hand_of_midas",
+            "pipe",
+            "sheepstick",
+            "orchid",
+            "soul_booster"
+        ]
+    },
+    "51": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "ward_sentry",
+            "boots",
+            "tranquil_boots",
+            "urn_of_shadows"
+        ],
+        "mid": [
+            "essence_distiller",
+            "blink",
+            "pavise",
+            "cyclone",
+            "force_staff"
+        ],
+        "late": [
+            "solar_crest",
+            "glimmer_cape",
+            "aeon_disk",
+            "lotus_orb",
+            "wind_waker"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "soul_booster",
+            "spirit_vessel",
+            "vladmir",
+            "ultimate_scepter",
+            "black_king_bar",
+            "crellas_crozier",
+            "phase_boots",
+            "sheepstick",
+            "shivas_guard"
+        ]
+    },
+    "52": {
+        "early": [
+            "branches",
+            "tango",
+            "faerie_fire",
+            "ward_observer",
+            "circlet",
+            "boots",
+            "arcane_boots",
+            "bottle"
+        ],
+        "mid": [
+            "kaya",
+            "blink",
+            "veil_of_discord",
+            "sange",
+            "kaya_and_sange"
+        ],
+        "late": [
+            "soul_booster",
+            "black_king_bar",
+            "shivas_guard",
+            "bloodstone",
+            "overwhelming_blink"
+        ],
+        "extensions": [
+            "yasha",
+            "yasha_and_kaya",
+            "cyclone",
+            "travel_boots",
+            "sheepstick",
+            "consecrated_wraps",
+            "rod_of_atos",
+            "wind_waker",
+            "guardian_greaves",
+            "crellas_crozier"
+        ]
+    },
+    "53": {
+        "early": [
+            "branches",
+            "faerie_fire",
+            "circlet",
+            "tango",
+            "ward_observer",
+            "boots",
+            "power_treads",
+            "javelin"
+        ],
+        "mid": [
+            "mjollnir",
+            "maelstrom",
+            "dragon_lance",
+            "force_staff",
+            "hurricane_pike"
+        ],
+        "late": [
+            "lesser_crit",
+            "black_king_bar",
+            "greater_crit",
+            "satanic",
+            "invis_sword"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "orchid",
+            "oblivion_staff",
+            "ultimate_scepter",
+            "butterfly",
+            "silver_edge",
+            "specialists_array",
+            "spirit_vessel",
+            "bloodthorn",
+            "ultimate_scepter_2"
+        ]
+    },
+    "54": {
+        "early": [
+            "gauntlets",
+            "branches",
+            "quelling_blade",
+            "tango",
+            "faerie_fire",
+            "boots",
+            "chainmail",
+            "phase_boots"
+        ],
+        "mid": [
+            "radiance",
+            "yasha",
+            "sange",
+            "armlet",
+            "sange_and_yasha"
+        ],
+        "late": [
+            "basher",
+            "ultimate_scepter",
+            "abyssal_blade",
+            "assault",
+            "manta"
+        ],
+        "extensions": [
+            "monkey_king_bar",
+            "black_king_bar",
+            "ultimate_scepter_2",
+            "nullifier",
+            "desolator",
+            "blink",
+            "lesser_crit",
+            "maelstrom",
+            "diffusal_blade",
+            "orchid"
+        ]
+    },
+    "55": {
+        "early": [
+            "branches",
+            "tango",
+            "circlet",
+            "magic_stick",
+            "clarity",
+            "boots",
+            "arcane_boots",
+            "helm_of_iron_will"
+        ],
+        "mid": [
+            "guardian_greaves",
+            "blink",
+            "mekansm",
+            "pipe",
+            "shivas_guard"
+        ],
+        "late": [
+            "black_king_bar",
+            "ultimate_scepter",
+            "sheepstick",
+            "soul_booster",
+            "octarine_core"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "crimson_guard",
+            "vanguard",
+            "consecrated_wraps",
+            "helm_of_the_dominator",
+            "lotus_orb",
+            "refresher",
+            "aeon_disk",
+            "travel_boots",
+            "overwhelming_blink"
+        ]
+    },
+    "56": {
+        "early": [
+            "branches",
+            "faerie_fire",
+            "magic_wand",
+            "ward_observer",
+            "boots",
+            "power_treads",
+            "falcon_blade"
+        ],
+        "mid": [
+            "desolator",
+            "aghanims_shard",
+            "dragon_lance",
+            "lesser_crit",
+            "force_staff"
+        ],
+        "late": [
+            "greater_crit",
+            "hurricane_pike",
+            "black_king_bar",
+            "ultimate_scepter",
+            "monkey_king_bar"
+        ],
+        "extensions": [
+            "sphere",
+            "nullifier",
+            "oblivion_staff",
+            "orchid",
+            "specialists_array",
+            "ultimate_scepter_2",
+            "hydras_breath",
+            "bloodthorn",
+            "sheepstick",
+            "travel_boots"
+        ]
+    },
+    "57": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "magic_stick",
+            "ward_dispenser",
+            "boots",
+            "chainmail",
+            "bracer"
+        ],
+        "mid": [
+            "echo_sabre",
+            "harpoon",
+            "blink",
+            "arcane_boots",
+            "radiance"
+        ],
+        "late": [
+            "black_king_bar",
+            "ultimate_scepter",
+            "soul_booster",
+            "octarine_core",
+            "solar_crest"
+        ],
+        "extensions": [
+            "phase_boots",
+            "ancient_janggo",
+            "aghanims_shard",
+            "yasha",
+            "holy_locket",
+            "orchid",
+            "sange",
+            "glimmer_cape",
+            "pipe",
+            "force_staff"
+        ]
+    },
+    "58": {
+        "early": [
+            "branches",
+            "ward_dispenser",
+            "tango",
+            "faerie_fire",
+            "blood_grenade",
+            "boots",
+            "urn_of_shadows",
+            "power_treads"
+        ],
+        "mid": [
+            "ancient_janggo",
+            "force_staff",
+            "pavise",
+            "solar_crest",
+            "dragon_lance"
+        ],
+        "late": [
+            "hurricane_pike",
+            "ultimate_scepter",
+            "black_king_bar",
+            "pipe",
+            "glimmer_cape"
+        ],
+        "extensions": [
+            "blink",
+            "vladmir",
+            "orchid",
+            "lotus_orb",
+            "essence_distiller",
+            "travel_boots",
+            "sheepstick",
+            "guardian_greaves",
+            "aghanims_shard",
+            "yasha"
+        ]
+    },
+    "59": {
+        "early": [
+            "gauntlets",
+            "faerie_fire",
+            "branches",
+            "ward_observer",
+            "tango",
+            "boots",
+            "helm_of_iron_will",
+            "armlet"
+        ],
+        "mid": [
+            "blink",
+            "sange",
+            "black_king_bar",
+            "aghanims_shard",
+            "power_treads"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "yasha",
+            "sange_and_yasha",
+            "satanic",
+            "force_staff"
+        ],
+        "extensions": [
+            "hurricane_pike",
+            "dragon_lance",
+            "travel_boots",
+            "phase_boots",
+            "ultimate_scepter_2",
+            "heavens_halberd",
+            "assault",
+            "consecrated_wraps",
+            "manta",
+            "ethereal_blade"
+        ]
+    },
+    "61": {
+        "early": [
+            "branches",
+            "circlet",
+            "tango",
+            "quelling_blade",
+            "slippers",
+            "boots",
+            "power_treads",
+            "soul_ring"
+        ],
+        "mid": [
+            "manta",
+            "yasha",
+            "oblivion_staff",
+            "orchid",
+            "black_king_bar"
+        ],
+        "late": [
+            "butterfly",
+            "skadi",
+            "bloodthorn",
+            "diffusal_blade",
+            "disperser"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "blink",
+            "lesser_crit",
+            "sange",
+            "sphere",
+            "sange_and_yasha",
+            "nullifier",
+            "pers",
+            "greater_crit",
+            "basher"
+        ]
+    },
+    "62": {
+        "early": [
+            "ward_dispenser",
+            "branches",
+            "blood_grenade",
+            "tango",
+            "ward_sentry",
+            "tranquil_boots",
+            "boots",
+            "urn_of_shadows"
+        ],
+        "mid": [
+            "ancient_janggo",
+            "boots_of_bearing",
+            "spirit_vessel",
+            "cyclone",
+            "arcane_boots"
+        ],
+        "late": [
+            "pipe",
+            "force_staff",
+            "lotus_orb",
+            "sheepstick",
+            "crimson_guard"
+        ],
+        "extensions": [
+            "solar_crest",
+            "orchid",
+            "pavise",
+            "oblivion_staff",
+            "pers",
+            "guardian_greaves",
+            "wind_waker",
+            "mekansm",
+            "vladmir",
+            "ultimate_scepter"
+        ]
+    },
+    "63": {
+        "early": [
+            "branches",
+            "faerie_fire",
+            "tango",
+            "circlet",
+            "magic_stick",
+            "boots",
+            "power_treads",
+            "falcon_blade"
+        ],
+        "mid": [
+            "aghanims_shard",
+            "dragon_lance",
+            "desolator",
+            "maelstrom",
+            "spirit_vessel"
+        ],
+        "late": [
+            "lesser_crit",
+            "greater_crit",
+            "black_king_bar",
+            "force_staff",
+            "satanic"
+        ],
+        "extensions": [
+            "mjollnir",
+            "sphere",
+            "hurricane_pike",
+            "specialists_array",
+            "pers",
+            "cyclone",
+            "yasha",
+            "manta",
+            "hydras_breath",
+            "monkey_king_bar"
+        ]
+    },
+    "64": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_dispenser",
+            "blood_grenade",
+            "magic_stick",
+            "boots",
+            "arcane_boots",
+            "null_talisman"
+        ],
+        "mid": [
+            "glimmer_cape",
+            "cyclone",
+            "aghanims_shard",
+            "force_staff",
+            "mekansm"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "blink",
+            "guardian_greaves",
+            "aether_lens",
+            "sheepstick"
+        ],
+        "extensions": [
+            "rod_of_atos",
+            "ancient_janggo",
+            "witch_blade",
+            "dragon_lance",
+            "pavise",
+            "maelstrom",
+            "lotus_orb",
+            "solar_crest",
+            "boots_of_bearing",
+            "travel_boots"
+        ]
+    },
+    "65": {
+        "early": [
+            "branches",
+            "circlet",
+            "tango",
+            "faerie_fire",
+            "ward_dispenser",
+            "boots",
+            "tranquil_boots",
+            "null_talisman"
+        ],
+        "mid": [
+            "blink",
+            "ancient_janggo",
+            "boots_of_bearing",
+            "force_staff",
+            "black_king_bar"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "shivas_guard",
+            "aether_lens",
+            "lotus_orb",
+            "hurricane_pike"
+        ],
+        "extensions": [
+            "pers",
+            "consecrated_wraps",
+            "soul_booster",
+            "ultimate_scepter_2",
+            "cyclone",
+            "refresher",
+            "travel_boots",
+            "veil_of_discord",
+            "manta",
+            "invis_sword"
+        ]
+    },
+    "66": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_sentry",
+            "smoke_of_deceit",
+            "boots",
+            "arcane_boots",
+            "ancient_janggo"
+        ],
+        "mid": [
+            "mekansm",
+            "guardian_greaves",
+            "pavise",
+            "vladmir",
+            "solar_crest"
+        ],
+        "late": [
+            "pipe",
+            "ultimate_scepter",
+            "glimmer_cape",
+            "force_staff",
+            "blink"
+        ],
+        "extensions": [
+            "holy_locket",
+            "crimson_guard",
+            "sheepstick",
+            "assault",
+            "black_king_bar",
+            "lotus_orb",
+            "meteor_hammer",
+            "aeon_disk",
+            "kaya",
+            "aghanims_shard"
+        ]
+    },
+    "67": {
+        "early": [
+            "branches",
+            "quelling_blade",
+            "tango",
+            "magic_stick",
+            "circlet",
+            "boots",
+            "power_treads",
+            "urn_of_shadows"
+        ],
+        "mid": [
+            "yasha",
+            "radiance",
+            "manta",
+            "blade_mail",
+            "pers"
+        ],
+        "late": [
+            "skadi",
+            "basher",
+            "butterfly",
+            "sange",
+            "abyssal_blade"
+        ],
+        "extensions": [
+            "orchid",
+            "black_king_bar",
+            "nullifier",
+            "diffusal_blade",
+            "bloodthorn",
+            "ultimate_scepter",
+            "refresher",
+            "oblivion_staff",
+            "mage_slayer",
+            "hand_of_midas"
+        ]
+    },
+    "68": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_sentry",
+            "ward_dispenser",
+            "boots",
+            "arcane_boots",
+            "tranquil_boots"
+        ],
+        "mid": [
+            "aghanims_shard",
+            "glimmer_cape",
+            "rod_of_atos",
+            "force_staff",
+            "pavise"
+        ],
+        "late": [
+            "blink",
+            "cyclone",
+            "sheepstick",
+            "aeon_disk",
+            "gungir"
+        ],
+        "extensions": [
+            "solar_crest",
+            "hand_of_midas",
+            "lotus_orb",
+            "essence_distiller",
+            "travel_boots",
+            "vladmir",
+            "refresher",
+            "soul_booster",
+            "octarine_core",
+            "hurricane_pike"
+        ]
+    },
+    "69": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "circlet",
+            "quelling_blade",
+            "bracer",
+            "chainmail",
+            "boots"
+        ],
+        "mid": [
+            "blink",
+            "black_king_bar",
+            "radiance",
+            "aghanims_shard",
+            "ancient_janggo"
+        ],
+        "late": [
+            "shivas_guard",
+            "ultimate_scepter",
+            "overwhelming_blink",
+            "soul_booster",
+            "ultimate_scepter_2"
+        ],
+        "extensions": [
+            "travel_boots",
+            "refresher",
+            "octarine_core",
+            "hand_of_midas",
+            "yasha",
+            "travel_boots_2",
+            "assault",
+            "sange",
+            "echo_sabre",
+            "phase_boots"
+        ]
+    },
+    "70": {
+        "early": [
+            "branches",
+            "quelling_blade",
+            "tango",
+            "magic_stick",
+            "faerie_fire",
+            "boots",
+            "ring_of_health",
+            "chainmail"
+        ],
+        "mid": [
+            "bfury",
+            "blink",
+            "basher",
+            "pers",
+            "black_king_bar"
+        ],
+        "late": [
+            "sange",
+            "abyssal_blade",
+            "ultimate_scepter",
+            "monkey_king_bar",
+            "satanic"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "ultimate_scepter_2",
+            "swift_blink",
+            "diffusal_blade",
+            "nullifier",
+            "phase_boots",
+            "lesser_crit",
+            "oblivion_staff",
+            "yasha",
+            "bloodthorn"
+        ]
+    },
+    "71": {
+        "early": [
+            "tango",
+            "boots",
+            "ward_observer",
+            "chainmail",
+            "phase_boots",
+            "bracer"
+        ],
+        "mid": [
+            "ancient_janggo",
+            "invis_sword",
+            "hand_of_midas",
+            "spirit_vessel",
+            "yasha"
+        ],
+        "late": [
+            "black_king_bar",
+            "kaya",
+            "yasha_and_kaya",
+            "cyclone",
+            "ultimate_scepter"
+        ],
+        "extensions": [
+            "silver_edge",
+            "aghanims_shard",
+            "vladmir",
+            "blade_mail",
+            "wind_waker",
+            "blink",
+            "pipe",
+            "solar_crest",
+            "glimmer_cape",
+            "boots_of_bearing"
+        ]
+    },
+    "72": {
+        "early": [
+            "branches",
+            "faerie_fire",
+            "tango",
+            "magic_stick",
+            "quelling_blade",
+            "boots",
+            "power_treads",
+            "falcon_blade"
+        ],
+        "mid": [
+            "lesser_crit",
+            "ultimate_scepter",
+            "black_king_bar",
+            "dragon_lance",
+            "greater_crit"
+        ],
+        "late": [
+            "satanic",
+            "butterfly",
+            "rapier",
+            "blink",
+            "monkey_king_bar"
+        ],
+        "extensions": [
+            "yasha",
+            "manta",
+            "force_staff",
+            "hurricane_pike",
+            "ultimate_scepter_2",
+            "swift_blink",
+            "sange_and_yasha",
+            "sange",
+            "aghanims_shard",
+            "invis_sword"
+        ]
+    },
+    "73": {
+        "early": [
+            "gauntlets",
+            "branches",
+            "quelling_blade",
+            "tango",
+            "magic_stick",
+            "boots",
+            "soul_ring",
+            "chainmail"
+        ],
+        "mid": [
+            "ultimate_scepter",
+            "radiance",
+            "blink",
+            "black_king_bar",
+            "yasha"
+        ],
+        "late": [
+            "assault",
+            "basher",
+            "sange",
+            "abyssal_blade",
+            "swift_blink"
+        ],
+        "extensions": [
+            "orchid",
+            "bloodthorn",
+            "manta",
+            "sange_and_yasha",
+            "nullifier",
+            "overwhelming_blink",
+            "travel_boots",
+            "monkey_king_bar",
+            "oblivion_staff",
+            "vladmir"
+        ]
+    },
+    "74": {
+        "early": [
+            "branches",
+            "circlet",
+            "faerie_fire",
+            "ward_observer",
+            "tango",
+            "null_talisman",
+            "staff_of_wizardry",
+            "boots"
+        ],
+        "mid": [
+            "travel_boots",
+            "aghanims_shard",
+            "meteor_hammer",
+            "kaya",
+            "soul_booster"
+        ],
+        "late": [
+            "octarine_core",
+            "black_king_bar",
+            "sheepstick",
+            "shivas_guard",
+            "ultimate_scepter"
+        ],
+        "extensions": [
+            "blink",
+            "rod_of_atos",
+            "refresher",
+            "travel_boots_2",
+            "gungir",
+            "ultimate_scepter_2",
+            "sphere",
+            "spirit_vessel",
+            "force_staff",
+            "cyclone"
+        ]
+    },
+    "75": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "faerie_fire",
+            "boots",
+            "arcane_boots",
+            "null_talisman"
+        ],
+        "mid": [
+            "force_staff",
+            "glimmer_cape",
+            "pavise",
+            "ancient_janggo",
+            "solar_crest"
+        ],
+        "late": [
+            "refresher",
+            "ultimate_scepter",
+            "hurricane_pike",
+            "blink",
+            "sheepstick"
+        ],
+        "extensions": [
+            "hand_of_midas",
+            "rod_of_atos",
+            "power_treads",
+            "aghanims_shard",
+            "essence_distiller",
+            "cyclone",
+            "dragon_lance",
+            "guardian_greaves",
+            "oblivion_staff",
+            "mekansm"
+        ]
+    },
+    "76": {
+        "early": [
+            "branches",
+            "mantle",
+            "ward_observer",
+            "tango",
+            "circlet",
+            "null_talisman",
+            "boots",
+            "power_treads"
+        ],
+        "mid": [
+            "witch_blade",
+            "oblivion_staff",
+            "dragon_lance",
+            "blink",
+            "force_staff"
+        ],
+        "late": [
+            "hurricane_pike",
+            "devastator",
+            "ultimate_scepter",
+            "sheepstick",
+            "black_king_bar"
+        ],
+        "extensions": [
+            "kaya",
+            "yasha",
+            "yasha_and_kaya",
+            "moon_shard",
+            "hand_of_midas",
+            "aghanims_shard",
+            "refresher",
+            "soul_booster",
+            "arcane_blink",
+            "monkey_king_bar"
+        ]
+    },
+    "77": {
+        "early": [
+            "branches",
+            "tango",
+            "sobi_mask",
+            "quelling_blade",
+            "faerie_fire",
+            "helm_of_iron_will",
+            "helm_of_the_dominator",
+            "null_talisman"
+        ],
+        "mid": [
+            "helm_of_the_overlord",
+            "aghanims_shard",
+            "assault",
+            "power_treads",
+            "oblivion_staff"
+        ],
+        "late": [
+            "black_king_bar",
+            "nullifier",
+            "blink",
+            "ultimate_scepter",
+            "basher"
+        ],
+        "extensions": [
+            "orchid",
+            "sheepstick",
+            "sange",
+            "abyssal_blade",
+            "bloodthorn",
+            "ancient_janggo",
+            "echo_sabre",
+            "harpoon",
+            "monkey_king_bar",
+            "invis_sword"
+        ]
+    },
+    "78": {
+        "early": [
+            "branches",
+            "circlet",
+            "tango",
+            "gauntlets",
+            "faerie_fire",
+            "boots",
+            "bracer",
+            "urn_of_shadows"
+        ],
+        "mid": [
+            "ultimate_scepter",
+            "hand_of_midas",
+            "blink",
+            "radiance",
+            "travel_boots"
+        ],
+        "late": [
+            "assault",
+            "refresher",
+            "black_king_bar",
+            "aeon_disk",
+            "soul_booster"
+        ],
+        "extensions": [
+            "octarine_core",
+            "spirit_vessel",
+            "yasha",
+            "basher",
+            "manta",
+            "phase_boots",
+            "sheepstick",
+            "ultimate_scepter_2",
+            "boots_of_bearing",
+            "orchid"
+        ]
+    },
+    "79": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "faerie_fire",
+            "boots",
+            "arcane_boots",
+            "tranquil_boots"
+        ],
+        "mid": [
+            "blink",
+            "aghanims_shard",
+            "aether_lens",
+            "glimmer_cape",
+            "solar_crest"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "force_staff",
+            "aeon_disk",
+            "travel_boots",
+            "vladmir"
+        ],
+        "extensions": [
+            "pavise",
+            "essence_distiller",
+            "cyclone",
+            "soul_booster",
+            "sheepstick",
+            "shivas_guard",
+            "ethereal_blade",
+            "travel_boots_2",
+            "lotus_orb",
+            "guardian_greaves"
+        ]
+    },
+    "80": {
+        "early": [
+            "branches",
+            "faerie_fire",
+            "quelling_blade",
+            "blight_stone",
+            "ward_observer",
+            "boots",
+            "power_treads",
+            "javelin"
+        ],
+        "mid": [
+            "mjollnir",
+            "maelstrom",
+            "ultimate_scepter",
+            "aghanims_shard",
+            "invis_sword"
+        ],
+        "late": [
+            "silver_edge",
+            "black_king_bar",
+            "butterfly",
+            "ultimate_scepter_2",
+            "refresher"
+        ],
+        "extensions": [
+            "diffusal_blade",
+            "monkey_king_bar",
+            "disperser",
+            "blink",
+            "basher",
+            "sange",
+            "assault",
+            "abyssal_blade",
+            "swift_blink",
+            "nullifier"
+        ]
+    },
+    "81": {
+        "early": [
+            "branches",
+            "tango",
+            "quelling_blade",
+            "magic_stick",
+            "gauntlets",
+            "boots",
+            "power_treads",
+            "bracer"
+        ],
+        "mid": [
+            "armlet",
+            "oblivion_staff",
+            "orchid",
+            "blink",
+            "echo_sabre"
+        ],
+        "late": [
+            "bloodthorn",
+            "heart",
+            "manta",
+            "ultimate_scepter",
+            "yasha"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "sange",
+            "sange_and_yasha",
+            "harpoon",
+            "black_king_bar",
+            "invis_sword",
+            "silver_edge",
+            "satanic",
+            "nullifier",
+            "assault"
+        ]
+    },
+    "82": {
+        "early": [
+            "branches",
+            "circlet",
+            "slippers",
+            "ward_observer",
+            "tango",
+            "wraith_band",
+            "boots",
+            "power_treads"
+        ],
+        "mid": [
+            "sange_and_yasha",
+            "sange",
+            "yasha",
+            "aghanims_shard",
+            "ultimate_scepter"
+        ],
+        "late": [
+            "skadi",
+            "blink",
+            "butterfly",
+            "ultimate_scepter_2",
+            "swift_blink"
+        ],
+        "extensions": [
+            "diffusal_blade",
+            "consecrated_wraps",
+            "disperser",
+            "black_king_bar",
+            "sheepstick",
+            "travel_boots",
+            "orchid",
+            "invis_sword",
+            "ethereal_blade",
+            "bloodthorn"
+        ]
+    },
+    "83": {
+        "early": [
+            "blood_grenade",
+            "ward_dispenser",
+            "boots",
+            "ward_observer",
+            "urn_of_shadows",
+            "tranquil_boots",
+            "arcane_boots"
+        ],
+        "mid": [
+            "blink",
+            "essence_distiller",
+            "pavise",
+            "solar_crest",
+            "ancient_janggo"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "force_staff",
+            "vladmir",
+            "cyclone",
+            "sheepstick"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "refresher",
+            "lotus_orb",
+            "pipe",
+            "blade_mail",
+            "wind_waker",
+            "phase_boots",
+            "glimmer_cape",
+            "travel_boots",
+            "meteor_hammer"
+        ]
+    },
+    "84": {
+        "early": [
+            "tango",
+            "branches",
+            "ward_dispenser",
+            "ward_sentry",
+            "gauntlets",
+            "boots",
+            "arcane_boots",
+            "soul_ring"
+        ],
+        "mid": [
+            "hand_of_midas",
+            "aether_lens",
+            "pavise",
+            "solar_crest",
+            "glimmer_cape"
+        ],
+        "late": [
+            "blink",
+            "vladmir",
+            "sheepstick",
+            "pipe",
+            "force_staff"
+        ],
+        "extensions": [
+            "ultimate_scepter",
+            "ancient_janggo",
+            "aghanims_shard",
+            "power_treads",
+            "vanguard",
+            "guardian_greaves",
+            "crimson_guard",
+            "lotus_orb",
+            "sange",
+            "heart"
+        ]
+    },
+    "85": {
+        "early": [
+            "branches",
+            "enchanted_mango",
+            "gauntlets",
+            "blood_grenade",
+            "tango",
+            "boots",
+            "chainmail",
+            "phase_boots"
+        ],
+        "mid": [
+            "blink",
+            "arcane_boots",
+            "lotus_orb",
+            "pers",
+            "aghanims_shard"
+        ],
+        "late": [
+            "black_king_bar",
+            "soul_booster",
+            "octarine_core",
+            "ultimate_scepter",
+            "shivas_guard"
+        ],
+        "extensions": [
+            "solar_crest",
+            "glimmer_cape",
+            "holy_locket",
+            "pavise",
+            "pipe",
+            "force_staff",
+            "blade_mail",
+            "sheepstick",
+            "travel_boots",
+            "guardian_greaves"
+        ]
+    },
+    "86": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_dispenser",
+            "blood_grenade",
+            "faerie_fire",
+            "boots",
+            "urn_of_shadows",
+            "arcane_boots"
+        ],
+        "mid": [
+            "essence_distiller",
+            "blink",
+            "aghanims_shard",
+            "aether_lens",
+            "glimmer_cape"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "cyclone",
+            "force_staff",
+            "aeon_disk",
+            "travel_boots"
+        ],
+        "extensions": [
+            "guardian_greaves",
+            "spirit_vessel",
+            "sheepstick",
+            "soul_booster",
+            "octarine_core",
+            "wind_waker",
+            "mekansm",
+            "sange",
+            "travel_boots_2",
+            "lotus_orb"
+        ]
+    },
+    "87": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "ward_sentry",
+            "boots",
+            "arcane_boots",
+            "blink"
+        ],
+        "mid": [
+            "glimmer_cape",
+            "pavise",
+            "ancient_janggo",
+            "solar_crest",
+            "force_staff"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "cyclone",
+            "invis_sword",
+            "refresher",
+            "aether_lens"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "vladmir",
+            "sheepstick",
+            "aeon_disk",
+            "hand_of_midas",
+            "mekansm",
+            "dagon",
+            "spirit_vessel"
+        ]
+    },
+    "88": {
+        "early": [
+            "branches",
+            "blood_grenade",
+            "tango",
+            "ward_sentry",
+            "ward_dispenser",
+            "boots",
+            "arcane_boots",
+            "tranquil_boots"
+        ],
+        "mid": [
+            "cyclone",
+            "blink",
+            "dagon",
+            "aghanims_shard",
+            "essence_distiller"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "force_staff",
+            "octarine_core",
+            "soul_booster",
+            "aeon_disk"
+        ],
+        "extensions": [
+            "kaya",
+            "yasha",
+            "aether_lens",
+            "yasha_and_kaya",
+            "phylactery",
+            "pers",
+            "sheepstick",
+            "lotus_orb",
+            "solar_crest",
+            "consecrated_wraps"
+        ]
+    },
+    "89": {
+        "early": [
+            "branches",
+            "circlet",
+            "slippers",
+            "tango",
+            "quelling_blade",
+            "boots",
+            "wraith_band",
+            "power_treads"
+        ],
+        "mid": [
+            "oblivion_staff",
+            "manta",
+            "yasha",
+            "orchid",
+            "heart"
+        ],
+        "late": [
+            "butterfly",
+            "bloodthorn",
+            "skadi",
+            "sheepstick",
+            "black_king_bar"
+        ],
+        "extensions": [
+            "diffusal_blade",
+            "ultimate_scepter",
+            "blink",
+            "travel_boots",
+            "ultimate_scepter_2",
+            "travel_boots_2",
+            "swift_blink",
+            "disperser",
+            "moon_shard",
+            "consecrated_wraps"
+        ]
+    },
+    "90": {
+        "early": [
+            "branches",
+            "tango",
+            "faerie_fire",
+            "ward_dispenser",
+            "blood_grenade",
+            "boots",
+            "urn_of_shadows",
+            "tranquil_boots"
+        ],
+        "mid": [
+            "holy_locket",
+            "force_staff",
+            "glimmer_cape",
+            "travel_boots",
+            "aghanims_shard"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "sheepstick",
+            "cyclone",
+            "black_king_bar",
+            "octarine_core"
+        ],
+        "extensions": [
+            "soul_booster",
+            "wind_waker",
+            "essence_distiller",
+            "blink",
+            "orchid",
+            "oblivion_staff",
+            "spirit_vessel",
+            "lotus_orb",
+            "solar_crest",
+            "aeon_disk"
+        ]
+    },
+    "91": {
+        "early": [
+            "branches",
+            "tango",
+            "ring_of_regen",
+            "blood_grenade",
+            "ward_dispenser",
+            "soul_ring",
+            "chainmail",
+            "bracer"
+        ],
+        "mid": [
+            "mekansm",
+            "holy_locket",
+            "ultimate_scepter",
+            "arcane_boots",
+            "glimmer_cape"
+        ],
+        "late": [
+            "heart",
+            "black_king_bar",
+            "vladmir",
+            "lotus_orb",
+            "guardian_greaves"
+        ],
+        "extensions": [
+            "consecrated_wraps",
+            "solar_crest",
+            "pavise",
+            "pipe",
+            "sange",
+            "shivas_guard",
+            "ancient_janggo",
+            "soul_booster",
+            "yasha",
+            "kaya"
+        ]
+    },
+    "92": {
+        "early": [
+            "branches",
+            "circlet",
+            "enchanted_mango",
+            "tango",
+            "faerie_fire",
+            "boots",
+            "null_talisman",
+            "tranquil_boots"
+        ],
+        "mid": [
+            "ancient_janggo",
+            "vladmir",
+            "aghanims_shard",
+            "boots_of_bearing",
+            "oblivion_staff"
+        ],
+        "late": [
+            "assault",
+            "ultimate_scepter",
+            "sheepstick",
+            "pipe",
+            "bloodthorn"
+        ],
+        "extensions": [
+            "orchid",
+            "crimson_guard",
+            "pers",
+            "consecrated_wraps",
+            "travel_boots",
+            "lotus_orb",
+            "witch_blade",
+            "mage_slayer",
+            "phylactery",
+            "blink"
+        ]
+    },
+    "93": {
+        "early": [
+            "branches",
+            "tango",
+            "quelling_blade",
+            "magic_stick",
+            "faerie_fire",
+            "boots",
+            "power_treads",
+            "blade_of_alacrity"
+        ],
+        "mid": [
+            "diffusal_blade",
+            "ultimate_scepter",
+            "mage_slayer",
+            "pers",
+            "invis_sword"
+        ],
+        "late": [
+            "black_king_bar",
+            "disperser",
+            "skadi",
+            "basher",
+            "silver_edge"
+        ],
+        "extensions": [
+            "echo_sabre",
+            "aghanims_shard",
+            "sange",
+            "ultimate_scepter_2",
+            "hand_of_midas",
+            "sange_and_yasha",
+            "yasha",
+            "harpoon",
+            "blink",
+            "orchid"
+        ]
+    },
+    "94": {
+        "early": [
+            "branches",
+            "magic_stick",
+            "circlet",
+            "enchanted_mango",
+            "quelling_blade",
+            "boots",
+            "power_treads",
+            "null_talisman"
+        ],
+        "mid": [
+            "manta",
+            "yasha",
+            "butterfly",
+            "diffusal_blade",
+            "lesser_crit"
+        ],
+        "late": [
+            "skadi",
+            "greater_crit",
+            "black_king_bar",
+            "blink",
+            "silver_edge"
+        ],
+        "extensions": [
+            "invis_sword",
+            "ultimate_scepter",
+            "disperser",
+            "monkey_king_bar",
+            "ultimate_scepter_2",
+            "swift_blink",
+            "rapier",
+            "maelstrom",
+            "force_staff",
+            "mjollnir"
+        ]
+    },
+    "95": {
+        "early": [
+            "branches",
+            "quelling_blade",
+            "magic_stick",
+            "tango",
+            "circlet",
+            "boots",
+            "power_treads",
+            "ring_of_health"
+        ],
+        "mid": [
+            "bfury",
+            "yasha",
+            "sange_and_yasha",
+            "sange",
+            "black_king_bar"
+        ],
+        "late": [
+            "basher",
+            "invis_sword",
+            "silver_edge",
+            "blink",
+            "monkey_king_bar"
+        ],
+        "extensions": [
+            "manta",
+            "maelstrom",
+            "ultimate_scepter",
+            "pers",
+            "echo_sabre",
+            "harpoon",
+            "satanic",
+            "abyssal_blade",
+            "mjollnir",
+            "diffusal_blade"
+        ]
+    },
+    "96": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "ring_of_protection",
+            "tango",
+            "faerie_fire",
+            "helm_of_iron_will",
+            "helm_of_the_dominator",
+            "bracer"
+        ],
+        "mid": [
+            "blink",
+            "heart",
+            "pers",
+            "lotus_orb",
+            "pipe"
+        ],
+        "late": [
+            "shivas_guard",
+            "black_king_bar",
+            "ultimate_scepter",
+            "overwhelming_blink",
+            "crimson_guard"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "blade_mail",
+            "vanguard",
+            "consecrated_wraps",
+            "soul_booster",
+            "sheepstick",
+            "octarine_core",
+            "ultimate_scepter_2",
+            "assault",
+            "meteor_hammer"
+        ]
+    },
+    "97": {
+        "early": [
+            "branches",
+            "circlet",
+            "tango",
+            "quelling_blade",
+            "faerie_fire",
+            "boots",
+            "power_treads",
+            "bracer"
+        ],
+        "mid": [
+            "blink",
+            "echo_sabre",
+            "harpoon",
+            "black_king_bar",
+            "yasha"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "refresher",
+            "lesser_crit",
+            "greater_crit",
+            "swift_blink"
+        ],
+        "extensions": [
+            "mask_of_madness",
+            "manta",
+            "invis_sword",
+            "kaya",
+            "force_staff",
+            "aether_lens",
+            "assault",
+            "sphere",
+            "yasha_and_kaya",
+            "oblivion_staff"
+        ]
+    },
+    "98": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "circlet",
+            "quelling_blade",
+            "boots",
+            "soul_ring",
+            "bracer"
+        ],
+        "mid": [
+            "kaya",
+            "sange",
+            "kaya_and_sange",
+            "blink",
+            "black_king_bar"
+        ],
+        "late": [
+            "shivas_guard",
+            "ultimate_scepter",
+            "soul_booster",
+            "octarine_core",
+            "sheepstick"
+        ],
+        "extensions": [
+            "lotus_orb",
+            "pers",
+            "overwhelming_blink",
+            "heart",
+            "consecrated_wraps",
+            "rod_of_atos",
+            "travel_boots",
+            "power_treads",
+            "aghanims_shard",
+            "ultimate_scepter_2"
+        ]
+    },
+    "99": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "circlet",
+            "enchanted_mango",
+            "boots",
+            "bracer",
+            "power_treads"
+        ],
+        "mid": [
+            "aghanims_shard",
+            "sange",
+            "consecrated_wraps",
+            "lotus_orb",
+            "yasha"
+        ],
+        "late": [
+            "heart",
+            "sange_and_yasha",
+            "black_king_bar",
+            "assault",
+            "nullifier"
+        ],
+        "extensions": [
+            "pers",
+            "blade_mail",
+            "ultimate_scepter",
+            "crimson_guard",
+            "vanguard",
+            "sphere",
+            "basher",
+            "pipe",
+            "cyclone",
+            "abyssal_blade"
+        ]
+    },
+    "100": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "smoke_of_deceit",
+            "boots",
+            "tranquil_boots",
+            "bottle"
+        ],
+        "mid": [
+            "blink",
+            "phase_boots",
+            "pavise",
+            "aghanims_shard",
+            "vladmir"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "black_king_bar",
+            "cyclone",
+            "force_staff",
+            "solar_crest"
+        ],
+        "extensions": [
+            "aeon_disk",
+            "lotus_orb",
+            "glimmer_cape",
+            "arcane_boots",
+            "boots_of_bearing",
+            "consecrated_wraps",
+            "travel_boots",
+            "wind_waker",
+            "ancient_janggo"
+        ]
+    },
+    "101": {
+        "early": [
+            "tango",
+            "branches",
+            "circlet",
+            "blood_grenade",
+            "mantle",
+            "null_talisman",
+            "boots",
+            "staff_of_wizardry"
+        ],
+        "mid": [
+            "arcane_boots",
+            "rod_of_atos",
+            "aghanims_shard",
+            "kaya",
+            "blink"
+        ],
+        "late": [
+            "sheepstick",
+            "sange",
+            "kaya_and_sange",
+            "ultimate_scepter",
+            "glimmer_cape"
+        ],
+        "extensions": [
+            "cyclone",
+            "force_staff",
+            "soul_booster",
+            "travel_boots",
+            "yasha",
+            "ethereal_blade",
+            "yasha_and_kaya",
+            "crellas_crozier",
+            "meteor_hammer",
+            "solar_crest"
+        ]
+    },
+    "102": {
+        "early": [
+            "branches",
+            "tango",
+            "magic_stick",
+            "quelling_blade",
+            "circlet",
+            "boots",
+            "chainmail",
+            "phase_boots"
+        ],
+        "mid": [
+            "radiance",
+            "yasha",
+            "manta",
+            "echo_sabre",
+            "blink"
+        ],
+        "late": [
+            "orchid",
+            "bloodthorn",
+            "basher",
+            "ultimate_scepter",
+            "sange"
+        ],
+        "extensions": [
+            "oblivion_staff",
+            "harpoon",
+            "arcane_boots",
+            "holy_locket",
+            "abyssal_blade",
+            "black_king_bar",
+            "guardian_greaves",
+            "glimmer_cape",
+            "swift_blink",
+            "pipe"
+        ]
+    },
+    "103": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "wind_lace",
+            "boots",
+            "chainmail",
+            "phase_boots"
+        ],
+        "mid": [
+            "ancient_janggo",
+            "pavise",
+            "ultimate_scepter",
+            "solar_crest",
+            "echo_sabre"
+        ],
+        "late": [
+            "lesser_crit",
+            "glimmer_cape",
+            "force_staff",
+            "boots_of_bearing",
+            "cyclone"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "mask_of_madness",
+            "harpoon",
+            "arcane_boots",
+            "greater_crit",
+            "basher",
+            "vladmir",
+            "hand_of_midas",
+            "lotus_orb",
+            "rod_of_atos"
+        ]
+    },
+    "104": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "quelling_blade",
+            "circlet",
+            "boots",
+            "bracer",
+            "chainmail"
+        ],
+        "mid": [
+            "blink",
+            "blade_mail",
+            "black_king_bar",
+            "lesser_crit",
+            "aghanims_shard"
+        ],
+        "late": [
+            "invis_sword",
+            "assault",
+            "silver_edge",
+            "ultimate_scepter",
+            "nullifier"
+        ],
+        "extensions": [
+            "phase_boots",
+            "greater_crit",
+            "echo_sabre",
+            "harpoon",
+            "soul_booster",
+            "desolator",
+            "octarine_core",
+            "diffusal_blade",
+            "revenants_brooch",
+            "travel_boots"
+        ]
+    },
+    "105": {
+        "early": [
+            "branches",
+            "tango",
+            "faerie_fire",
+            "blood_grenade",
+            "ward_sentry",
+            "boots",
+            "tranquil_boots",
+            "urn_of_shadows"
+        ],
+        "mid": [
+            "arcane_boots",
+            "glimmer_cape",
+            "aether_lens",
+            "essence_distiller",
+            "pavise"
+        ],
+        "late": [
+            "force_staff",
+            "sheepstick",
+            "lotus_orb",
+            "cyclone",
+            "soul_booster"
+        ],
+        "extensions": [
+            "solar_crest",
+            "guardian_greaves",
+            "octarine_core",
+            "mekansm",
+            "blink",
+            "kaya",
+            "pers",
+            "ultimate_scepter",
+            "travel_boots",
+            "yasha"
+        ]
+    },
+    "106": {
+        "early": [
+            "branches",
+            "tango",
+            "faerie_fire",
+            "ward_observer",
+            "quelling_blade",
+            "boots",
+            "bottle",
+            "urn_of_shadows"
+        ],
+        "mid": [
+            "spirit_vessel",
+            "pers",
+            "mage_slayer",
+            "kaya",
+            "phase_boots"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "black_king_bar",
+            "sange",
+            "kaya_and_sange",
+            "shivas_guard"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "soul_booster",
+            "ultimate_scepter_2",
+            "travel_boots",
+            "octarine_core",
+            "sphere",
+            "skadi",
+            "refresher",
+            "cyclone",
+            "bloodstone"
+        ]
+    },
+    "107": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_observer",
+            "faerie_fire",
+            "circlet",
+            "boots",
+            "bottle",
+            "urn_of_shadows"
+        ],
+        "mid": [
+            "spirit_vessel",
+            "black_king_bar",
+            "kaya",
+            "power_treads",
+            "sange"
+        ],
+        "late": [
+            "shivas_guard",
+            "kaya_and_sange",
+            "soul_booster",
+            "octarine_core",
+            "blink"
+        ],
+        "extensions": [
+            "aether_lens",
+            "ultimate_scepter",
+            "bloodstone",
+            "blade_mail",
+            "essence_distiller",
+            "ultimate_scepter_2",
+            "travel_boots",
+            "heart",
+            "cyclone",
+            "refresher"
+        ]
+    },
+    "108": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "circlet",
+            "quelling_blade",
+            "boots",
+            "soul_ring",
+            "bracer"
+        ],
+        "mid": [
+            "aghanims_shard",
+            "ultimate_scepter",
+            "rod_of_atos",
+            "pipe",
+            "power_treads"
+        ],
+        "late": [
+            "black_king_bar",
+            "shivas_guard",
+            "soul_booster",
+            "gungir",
+            "lotus_orb"
+        ],
+        "extensions": [
+            "octarine_core",
+            "crimson_guard",
+            "sheepstick",
+            "mekansm",
+            "guardian_greaves",
+            "vanguard",
+            "travel_boots",
+            "ultimate_scepter_2",
+            "phase_boots",
+            "arcane_boots"
+        ]
+    },
+    "109": {
+        "early": [
+            "branches",
+            "quelling_blade",
+            "tango",
+            "magic_stick",
+            "faerie_fire",
+            "boots",
+            "power_treads",
+            "falcon_blade"
+        ],
+        "mid": [
+            "yasha",
+            "manta",
+            "dragon_lance",
+            "aghanims_shard",
+            "force_staff"
+        ],
+        "late": [
+            "skadi",
+            "black_king_bar",
+            "hurricane_pike",
+            "lesser_crit",
+            "greater_crit"
+        ],
+        "extensions": [
+            "butterfly",
+            "monkey_king_bar",
+            "ultimate_scepter",
+            "ultimate_scepter_2",
+            "blink",
+            "swift_blink",
+            "satanic",
+            "specialists_array",
+            "hydras_breath",
+            "invis_sword"
+        ]
+    },
+    "110": {
+        "early": [
+            "branches",
+            "tango",
+            "faerie_fire",
+            "blood_grenade",
+            "ward_dispenser",
+            "boots",
+            "tranquil_boots",
+            "bracer"
+        ],
+        "mid": [
+            "aghanims_shard",
+            "pavise",
+            "solar_crest",
+            "spirit_vessel",
+            "cyclone"
+        ],
+        "late": [
+            "refresher",
+            "aeon_disk",
+            "sheepstick",
+            "shivas_guard",
+            "pipe"
+        ],
+        "extensions": [
+            "force_staff",
+            "glimmer_cape",
+            "lotus_orb",
+            "black_king_bar",
+            "blink",
+            "ultimate_scepter",
+            "essence_distiller",
+            "vladmir",
+            "crimson_guard",
+            "kaya"
+        ]
+    },
+    "111": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_dispenser",
+            "magic_stick",
+            "boots",
+            "arcane_boots",
+            "null_talisman"
+        ],
+        "mid": [
+            "blink",
+            "mekansm",
+            "glimmer_cape",
+            "aether_lens",
+            "guardian_greaves"
+        ],
+        "late": [
+            "aeon_disk",
+            "force_staff",
+            "invis_sword",
+            "ultimate_scepter",
+            "holy_locket"
+        ],
+        "extensions": [
+            "aghanims_shard",
+            "black_king_bar",
+            "solar_crest",
+            "pavise",
+            "essence_distiller",
+            "travel_boots",
+            "vladmir",
+            "soul_booster",
+            "octarine_core"
+        ]
+    },
+    "112": {
+        "early": [
+            "branches",
+            "ward_dispenser",
+            "tango",
+            "blood_grenade",
+            "faerie_fire",
+            "boots",
+            "null_talisman",
+            "arcane_boots"
+        ],
+        "mid": [
+            "blink",
+            "power_treads",
+            "glimmer_cape",
+            "force_staff",
+            "holy_locket"
+        ],
+        "late": [
+            "aeon_disk",
+            "aether_lens",
+            "invis_sword",
+            "travel_boots",
+            "orchid"
+        ],
+        "extensions": [
+            "vladmir",
+            "refresher",
+            "hurricane_pike",
+            "ancient_janggo",
+            "black_king_bar",
+            "solar_crest",
+            "aghanims_shard",
+            "pavise",
+            "cyclone",
+            "dagon"
+        ]
+    },
+    "113": {
+        "early": [
+            "branches",
+            "circlet",
+            "ward_observer",
+            "faerie_fire",
+            "tango",
+            "hand_of_midas",
+            "boots",
+            "javelin"
+        ],
+        "mid": [
+            "maelstrom",
+            "mjollnir",
+            "oblivion_staff",
+            "orchid",
+            "travel_boots"
+        ],
+        "late": [
+            "bloodthorn",
+            "force_staff",
+            "hurricane_pike",
+            "sheepstick",
+            "blink"
+        ],
+        "extensions": [
+            "dragon_lance",
+            "yasha",
+            "manta",
+            "aghanims_shard",
+            "hydras_breath",
+            "monkey_king_bar",
+            "specialists_array",
+            "invis_sword",
+            "power_treads",
+            "black_king_bar"
+        ]
+    },
+    "114": {
+        "early": [
+            "branches",
+            "tango",
+            "circlet",
+            "quelling_blade",
+            "slippers",
+            "boots",
+            "power_treads",
+            "wraith_band"
+        ],
+        "mid": [
+            "desolator",
+            "echo_sabre",
+            "black_king_bar",
+            "aghanims_shard",
+            "diffusal_blade"
+        ],
+        "late": [
+            "skadi",
+            "harpoon",
+            "lesser_crit",
+            "basher",
+            "nullifier"
+        ],
+        "extensions": [
+            "yasha",
+            "manta",
+            "mage_slayer",
+            "pers",
+            "maelstrom",
+            "butterfly",
+            "sange",
+            "bfury",
+            "ultimate_scepter",
+            "greater_crit"
+        ]
+    },
+    "119": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "faerie_fire",
+            "ward_dispenser",
+            "boots",
+            "tranquil_boots",
+            "urn_of_shadows"
+        ],
+        "mid": [
+            "cyclone",
+            "blink",
+            "essence_distiller",
+            "aghanims_shard",
+            "arcane_boots"
+        ],
+        "late": [
+            "force_staff",
+            "glimmer_cape",
+            "aeon_disk",
+            "sheepstick",
+            "soul_booster"
+        ],
+        "extensions": [
+            "spirit_vessel",
+            "travel_boots",
+            "octarine_core",
+            "wind_waker",
+            "ultimate_scepter",
+            "aether_lens",
+            "boots_of_bearing",
+            "vladmir",
+            "black_king_bar",
+            "sphere"
+        ]
+    },
+    "120": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_observer",
+            "faerie_fire",
+            "circlet",
+            "boots",
+            "bottle",
+            "blade_of_alacrity"
+        ],
+        "mid": [
+            "diffusal_blade",
+            "blink",
+            "power_treads",
+            "aghanims_shard",
+            "ultimate_scepter"
+        ],
+        "late": [
+            "basher",
+            "soul_booster",
+            "octarine_core",
+            "disperser",
+            "ultimate_scepter_2"
+        ],
+        "extensions": [
+            "shivas_guard",
+            "mage_slayer",
+            "refresher",
+            "travel_boots",
+            "sange",
+            "nullifier",
+            "pers",
+            "abyssal_blade",
+            "overwhelming_blink",
+            "sphere"
+        ]
+    },
+    "121": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_dispenser",
+            "blood_grenade",
+            "faerie_fire",
+            "boots",
+            "arcane_boots",
+            "null_talisman"
+        ],
+        "mid": [
+            "blink",
+            "glimmer_cape",
+            "aghanims_shard",
+            "aether_lens",
+            "force_staff"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "sheepstick",
+            "aeon_disk",
+            "cyclone",
+            "invis_sword"
+        ],
+        "extensions": [
+            "solar_crest",
+            "essence_distiller",
+            "lotus_orb",
+            "ethereal_blade",
+            "ultimate_scepter_2",
+            "wind_waker",
+            "pavise",
+            "travel_boots",
+            "hand_of_midas",
+            "black_king_bar"
+        ]
+    },
+    "123": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_dispenser",
+            "faerie_fire",
+            "blood_grenade",
+            "boots",
+            "urn_of_shadows",
+            "arcane_boots"
+        ],
+        "mid": [
+            "essence_distiller",
+            "aghanims_shard",
+            "rod_of_atos",
+            "blink",
+            "force_staff"
+        ],
+        "late": [
+            "glimmer_cape",
+            "cyclone",
+            "sheepstick",
+            "solar_crest",
+            "aether_lens"
+        ],
+        "extensions": [
+            "pavise",
+            "lotus_orb",
+            "wind_waker",
+            "aeon_disk",
+            "spirit_vessel",
+            "travel_boots",
+            "ethereal_blade",
+            "vladmir",
+            "ultimate_scepter",
+            "gungir"
+        ]
+    },
+    "126": {
+        "early": [
+            "branches",
+            "tango",
+            "ward_observer",
+            "faerie_fire",
+            "quelling_blade",
+            "boots",
+            "bottle",
+            "urn_of_shadows"
+        ],
+        "mid": [
+            "aghanims_shard",
+            "spirit_vessel",
+            "power_treads",
+            "ultimate_scepter",
+            "kaya"
+        ],
+        "late": [
+            "black_king_bar",
+            "yasha",
+            "yasha_and_kaya",
+            "manta",
+            "shivas_guard"
+        ],
+        "extensions": [
+            "cyclone",
+            "mage_slayer",
+            "soul_booster",
+            "pers",
+            "octarine_core",
+            "phase_boots",
+            "witch_blade",
+            "desolator",
+            "nullifier",
+            "travel_boots"
+        ]
+    },
+    "128": {
+        "early": [
+            "branches",
+            "tango",
+            "faerie_fire",
+            "ward_observer",
+            "ward_dispenser",
+            "boots",
+            "soul_ring",
+            "bottle"
+        ],
+        "mid": [
+            "aghanims_shard",
+            "blink",
+            "kaya",
+            "travel_boots",
+            "arcane_boots"
+        ],
+        "late": [
+            "black_king_bar",
+            "yasha",
+            "yasha_and_kaya",
+            "refresher",
+            "shivas_guard"
+        ],
+        "extensions": [
+            "force_staff",
+            "sheepstick",
+            "travel_boots_2",
+            "aeon_disk",
+            "rod_of_atos",
+            "guardian_greaves",
+            "glimmer_cape",
+            "mekansm",
+            "essence_distiller",
+            "cyclone"
+        ]
+    },
+    "129": {
+        "early": [
+            "gauntlets",
+            "branches",
+            "tango",
+            "quelling_blade",
+            "circlet",
+            "bracer",
+            "boots",
+            "chainmail"
+        ],
+        "mid": [
+            "blink",
+            "aghanims_shard",
+            "cyclone",
+            "phase_boots",
+            "black_king_bar"
+        ],
+        "late": [
+            "sheepstick",
+            "refresher",
+            "satanic",
+            "shivas_guard",
+            "sange"
+        ],
+        "extensions": [
+            "desolator",
+            "vladmir",
+            "armlet",
+            "lotus_orb",
+            "wind_waker",
+            "ultimate_scepter",
+            "kaya",
+            "overwhelming_blink",
+            "pers",
+            "travel_boots"
+        ]
+    },
+    "131": {
+        "early": [
+            "branches",
+            "tango",
+            "faerie_fire",
+            "blood_grenade",
+            "ward_dispenser",
+            "boots",
+            "urn_of_shadows",
+            "arcane_boots"
+        ],
+        "mid": [
+            "blink",
+            "essence_distiller",
+            "aether_lens",
+            "glimmer_cape",
+            "pavise"
+        ],
+        "late": [
+            "ultimate_scepter",
+            "force_staff",
+            "cyclone",
+            "aeon_disk",
+            "solar_crest"
+        ],
+        "extensions": [
+            "rod_of_atos",
+            "sheepstick",
+            "lotus_orb",
+            "black_king_bar",
+            "gungir",
+            "travel_boots",
+            "refresher",
+            "crimson_guard",
+            "mekansm",
+            "ancient_janggo"
+        ]
+    },
+    "135": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "circlet",
+            "quelling_blade",
+            "boots",
+            "bracer",
+            "chainmail"
+        ],
+        "mid": [
+            "echo_sabre",
+            "aghanims_shard",
+            "harpoon",
+            "black_king_bar",
+            "phase_boots"
+        ],
+        "late": [
+            "assault",
+            "basher",
+            "blink",
+            "sange",
+            "abyssal_blade"
+        ],
+        "extensions": [
+            "desolator",
+            "yasha",
+            "nullifier",
+            "blade_mail",
+            "sange_and_yasha",
+            "satanic",
+            "overwhelming_blink",
+            "ultimate_scepter",
+            "orchid",
+            "lotus_orb"
+        ]
+    },
+    "136": {
+        "early": [
+            "branches",
+            "tango",
+            "blood_grenade",
+            "ward_sentry",
+            "magic_stick",
+            "boots",
+            "chainmail",
+            "phase_boots"
+        ],
+        "mid": [
+            "pavise",
+            "solar_crest",
+            "black_king_bar",
+            "aghanims_shard",
+            "blink"
+        ],
+        "late": [
+            "glimmer_cape",
+            "basher",
+            "vladmir",
+            "lesser_crit",
+            "sange"
+        ],
+        "extensions": [
+            "ultimate_scepter",
+            "greater_crit",
+            "abyssal_blade",
+            "armlet",
+            "nullifier",
+            "lotus_orb",
+            "travel_boots",
+            "force_staff",
+            "bfury",
+            "sange_and_yasha"
+        ]
+    },
+    "137": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "ward_observer",
+            "quelling_blade",
+            "chainmail",
+            "boots",
+            "phase_boots"
+        ],
+        "mid": [
+            "blink",
+            "black_king_bar",
+            "aghanims_shard",
+            "consecrated_wraps",
+            "ultimate_scepter"
+        ],
+        "late": [
+            "shivas_guard",
+            "soul_booster",
+            "sphere",
+            "heart",
+            "bloodstone"
+        ],
+        "extensions": [
+            "ultimate_scepter_2",
+            "ancient_janggo",
+            "kaya",
+            "overwhelming_blink",
+            "travel_boots",
+            "sange",
+            "crellas_crozier",
+            "travel_boots_2",
+            "kaya_and_sange",
+            "lotus_orb"
+        ]
+    },
+    "138": {
+        "early": [
+            "branches",
+            "faerie_fire",
+            "magic_wand",
+            "ward_observer",
+            "boots",
+            "power_treads",
+            "falcon_blade"
+        ],
+        "mid": [
+            "maelstrom",
+            "dragon_lance",
+            "mask_of_madness",
+            "mjollnir",
+            "force_staff"
+        ],
+        "late": [
+            "black_king_bar",
+            "hurricane_pike",
+            "lesser_crit",
+            "greater_crit",
+            "blink"
+        ],
+        "extensions": [
+            "invis_sword",
+            "silver_edge",
+            "swift_blink",
+            "satanic",
+            "ultimate_scepter",
+            "rod_of_atos",
+            "monkey_king_bar",
+            "manta",
+            "yasha",
+            "moon_shard"
+        ]
+    },
+    "145": {
+        "early": [
+            "branches",
+            "faerie_fire",
+            "tango",
+            "circlet",
+            "quelling_blade",
+            "boots",
+            "power_treads",
+            "ring_of_health"
+        ],
+        "mid": [
+            "mage_slayer",
+            "desolator",
+            "pers",
+            "yasha",
+            "manta"
+        ],
+        "late": [
+            "black_king_bar",
+            "ultimate_scepter",
+            "lesser_crit",
+            "blink",
+            "ultimate_scepter_2"
+        ],
+        "extensions": [
+            "butterfly",
+            "greater_crit",
+            "satanic",
+            "swift_blink",
+            "monkey_king_bar",
+            "nullifier",
+            "rapier",
+            "skadi",
+            "sphere",
+            "diffusal_blade"
+        ]
+    },
+    "155": {
+        "early": [
+            "branches",
+            "gauntlets",
+            "tango",
+            "magic_stick",
+            "faerie_fire",
+            "boots",
+            "chainmail",
+            "soul_ring"
+        ],
+        "mid": [
+            "kaya",
+            "aghanims_shard",
+            "sange",
+            "kaya_and_sange",
+            "pers"
+        ],
+        "late": [
+            "black_king_bar",
+            "ultimate_scepter",
+            "lotus_orb",
+            "shivas_guard",
+            "sphere"
+        ],
+        "extensions": [
+            "arcane_boots",
+            "solar_crest",
+            "glimmer_cape",
+            "meteor_hammer",
+            "spirit_vessel",
+            "pavise",
+            "soul_booster",
+            "ultimate_scepter_2",
+            "travel_boots",
+            "phase_boots"
+        ]
+    }
+}

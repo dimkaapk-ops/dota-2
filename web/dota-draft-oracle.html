@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dota 2 Draft Oracle Pro</title>
+    <!-- Системный скрипт Eel -->
+    <script type="text/javascript" src="/eel.js"></script>
+    
+    <!-- ПОЛНОЕ ВОССТАНОВЛЕНИЕ ТВОЕГО ДИЗАЙНА -->
+    <style>
+        :root {
+            --bg-main: #0b0f19;
+            --bg-panel: #131b2c;
+            --bg-input: #1e293b;
+            --violet: #8b5cf6;
+            --violet-hover: #7c3aed;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+            --line: #334155;
+            --success: #10b981;
+            --danger: #ef4444;
+            --radiant: #38bdf8;
+            --dire: #f87171;
+        }
+        
+        * { box-sizing: border-box; }
+        
+        body { 
+            margin: 0; 
+            font-family: 'Segoe UI', system-ui, sans-serif; 
+            background: var(--bg-main); 
+            color: var(--text-main); 
+            overflow: hidden;
+        }
+
+        /* --- ШАПКА И НАВИГАЦИЯ --- */
+        .app-header { display: flex; align-items: center; justify-content: space-between; padding: 15px 30px; background: var(--bg-panel); border-bottom: 1px solid var(--line); }
+        .logo-area { display: flex; align-items: center; gap: 15px; }
+        .logo-icon { font-size: 2.2rem; }
+        .version { font-size: 0.7rem; color: var(--text-dim); letter-spacing: 1px; }
+        h1 { margin: 0; font-size: 1.5rem; font-weight: 700; color: #fff; letter-spacing: 1px;}
+        
+        .tab-navigation { display: flex; gap: 10px; background: var(--bg-main); padding: 6px; border-radius: 12px; border: 1px solid var(--line); }
+        .tab-trigger { background: transparent; border: none; color: var(--text-dim); padding: 10px 20px; border-radius: 8px; cursor: pointer; font-weight: 600; transition: 0.2s; display: flex; align-items: center; gap: 8px; }
+        .tab-trigger:hover { color: #fff; background: rgba(255,255,255,0.05); }
+        .tab-trigger.active { background: var(--violet); color: #fff; box-shadow: 0 0 15px rgba(139, 92, 246, 0.4); }
+        
+        .status-indicator { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--text-dim); }
+        .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--text-dim); }
+        .dot.is-active { background: var(--success); box-shadow: 0 0 8px var(--success); }
+
+        /* --- ОСНОВНАЯ РАБОЧАЯ ЗОНА --- */
+        .main-content { padding: 20px; height: calc(100vh - 80px); overflow-y: auto; }
+        .tab-pane { display: none; animation: fadeIn 0.3s ease; }
+        .tab-pane.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* --- ВКЛАДКА 1: ДРАФТ --- */
+        .draft-layout { display: grid; grid-template-columns: 260px 1fr 260px; gap: 20px; }
+        .team-panel { background: var(--bg-panel); padding: 20px; border-radius: 12px; border: 1px solid var(--line); }
+        .team-header { margin-bottom: 15px; display: flex; flex-direction: column; }
+        .team-header.radiant { border-left: 4px solid var(--radiant); padding-left: 10px; }
+        .team-header.dire { border-left: 4px solid var(--dire); padding-left: 10px; }
+        .team-label { font-size: 0.7rem; color: var(--text-dim); letter-spacing: 1px; }
+        .team-header h3 { margin: 5px 0 0 0; font-size: 1.3rem; color: #fff; }
+        .help-text { font-size: 0.8rem; color: var(--text-dim); margin-bottom: 20px; line-height: 1.4; }
+        
+        /* Слоты */
+        .slots { display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px; }
+        .draft-slot { background: var(--bg-input); border: 1px dashed var(--line); border-radius: 10px; min-height: 64px; display: flex; align-items: center; padding: 10px; cursor: pointer; transition: 0.2s; width: 100%; text-align: left; color: inherit; }
+        .draft-slot:hover { border-color: var(--violet); background: rgba(139, 92, 246, 0.05); }
+        .draft-slot.is-occupied { border-style: solid; }
+        .slot-role { font-size: 0.65rem; color: var(--text-dim); display: block; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px;}
+        .slot-placeholder { font-size: 0.8rem; color: var(--text-dim); }
+        .slot-media img { width: 42px; height: 42px; border-radius: 6px; margin-right: 12px; border: 1px solid var(--line); }
+        .slot-name { font-weight: 600; font-size: 0.9rem; color: #fff; }
+        .slot-copy { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; }
+        .slot-winrate { font-size: 0.8rem; font-weight: 700; padding: 4px 8px; border-radius: 6px; background: rgba(0,0,0,0.3); }
+
+        /* Центральная панель героев */
+        .center-panel { background: var(--bg-panel); padding: 25px; border-radius: 12px; border: 1px solid var(--line); }
+        .panel-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 25px; }
+        .section-kicker { margin: 0; font-size: 0.75rem; color: var(--success); text-transform: uppercase; letter-spacing: 1px; font-weight: 600; }
+        .panel-header h2 { margin: 5px 0 0 0; font-size: 1.5rem; color: #fff; }
+        
+        /* Кнопки и Инпуты */
+        .button { background: var(--violet); color: #fff; border: none; padding: 12px 20px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: 0.2s; width: 100%; text-align: center; }
+        .button:hover { background: var(--violet-hover); box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3); transform: translateY(-1px); }
+        .button--secondary { background: rgba(255,255,255,0.05); border: 1px solid var(--line); width: auto; color: var(--text-main); }
+        .button--secondary:hover { background: rgba(255,255,255,0.1); border-color: var(--text-dim); box-shadow: none; }
+        
+        .toolbar { display: flex; gap: 15px; margin-bottom: 20px; }
+        .text-input, .select-input { background: var(--bg-main); border: 1px solid var(--line); color: #fff; padding: 12px 15px; border-radius: 8px; outline: none; flex-grow: 1; font-family: inherit; font-size: 0.95rem; }
+        .text-input:focus, .select-input:focus { border-color: var(--violet); box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.2); }
+        .select-input { flex-grow: 0; width: 160px; cursor: pointer; }
+        
+        .selection-bar { background: rgba(139, 92, 246, 0.08); border: 1px solid rgba(139, 92, 246, 0.3); padding: 12px 20px; border-radius: 8px; display: flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+        .selection-label { color: var(--text-dim); }
+        #selected-hero-name, #build-selected-hero-name { color: #fff; font-size: 1.1rem; font-weight: 600; }
+        .text-button { background: transparent; border: none; color: var(--violet); cursor: pointer; text-decoration: underline; margin-left: auto; font-weight: 600; }
+        .text-button:hover { color: var(--violet-hover); }
+        
+        .inline-status { font-size: 0.9rem; margin-bottom: 15px; color: var(--text-dim); font-weight: 500; }
+        .inline-status[data-kind="success"] { color: var(--success); }
+        .inline-status[data-kind="error"] { color: var(--danger); }
+        .inline-status[data-kind="warning"] { color: orange; }
+
+        /* Сетка героев (Hero Grid) */
+        .hero-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(85px, 1fr)); gap: 12px; max-height: 520px; overflow-y: auto; padding-right: 10px; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--bg-main); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--violet); }
+        
+        .hero-card { background: var(--bg-input); border: 1px solid var(--line); border-radius: 10px; padding: 8px; cursor: pointer; transition: all 0.2s; display: flex; flex-direction: column; align-items: center; color: #fff; text-align: center; }
+        .hero-card:hover:not(:disabled) { border-color: var(--violet); transform: translateY(-3px); box-shadow: 0 4px 12px rgba(0,0,0,0.5); }
+        .hero-card.is-selected { border-color: var(--success); box-shadow: 0 0 0 2px var(--success); }
+        .hero-card:disabled { opacity: 0.3; cursor: not-allowed; filter: grayscale(100%); }
+        .hero-card img { width: 100%; border-radius: 6px; margin-bottom: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+        .hero-card-name { font-size: 0.7rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; margin-bottom: 4px; }
+        .hero-card-rate { font-size: 0.75rem; font-weight: 700; }
+        .is-win { color: var(--success); }
+        .is-loss { color: var(--danger); }
+
+        /* Контрпики */
+        .suggestions-panel { margin-top: 25px; border-top: 1px solid var(--line); padding-top: 20px; }
+        .suggestions-header h3 { margin: 0 0 15px 0; font-size: 1.1rem; color: #fff; }
+        .suggestions-cards { display: flex; gap: 15px; overflow-x: auto; padding-bottom: 15px; }
+        .suggestion-card { min-width: 130px; background: rgba(139, 92, 246, 0.05); border: 1px solid var(--violet); border-radius: 10px; padding: 12px; display: flex; flex-direction: column; align-items: center; color: #fff; cursor: pointer; transition: 0.2s; }
+        .suggestion-card:hover { transform: translateY(-2px); background: rgba(139, 92, 246, 0.15); }
+        .suggestion-card img { width: 100%; border-radius: 6px; margin-bottom: 10px; }
+        .suggestion-card strong { font-size: 0.85rem; margin-bottom: 6px; text-align: center; }
+        .suggestion-card span { font-size: 0.8rem; font-weight: 700; color: var(--success); background: rgba(0,0,0,0.3); padding: 4px 8px; border-radius: 6px;}
+
+        /* --- ВКЛАДКА 4: СБОРКИ --- */
+        .build-stage h4 { margin: 0 0 15px 0; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 1px; }
+        .item-grid { display: flex; flex-wrap: wrap; gap: 12px; background: rgba(0,0,0,0.3); padding: 20px; border-radius: 10px; border: 1px solid var(--line); }
+        .item-icon { width: 65px; height: 48px; border-radius: 6px; border: 1px solid var(--line); box-shadow: 0 4px 8px rgba(0,0,0,0.4); transition: 0.2s; }
+        .item-icon:hover { transform: scale(1.1); border-color: var(--violet); }
+        
+        .panel { background: var(--bg-panel); border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+    </style>
+</head>
+<body>
+
+    <header class="app-header">
+        <div class="logo-area">
+            <div class="logo-icon">🔮</div>
+            <div>
+                <div class="version">DOTA 2 · DRAFT INTELLIGENCE V3.0</div>
+                <h1>DRAFT ORACLE PRO</h1>
+            </div>
+        </div>
+        <nav class="tab-navigation">
+            <button class="tab-trigger" data-tab="pane-meta">📈 Мета патча</button>
+            <button class="tab-trigger" data-tab="pane-news">📰 Новости</button>
+            <button class="tab-trigger" data-tab="pane-draft">📋 Драфт и Аналитика</button>
+            <button class="tab-trigger" data-tab="pane-scanner">📷 Умный Авто-сканер</button>
+            <button class="tab-trigger" data-tab="pane-profile">👤 Профиль игрока</button>
+            <button class="tab-trigger" data-tab="pane-builds">🛠 Контр-сборки</button>
+        </nav>
+        <div class="status-indicator">
+            <span class="dot is-active"></span> OpenDota Connected
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- ВКЛАДКА 0: ГЛАВНАЯ СТРАНИЦА -->
+        <div id="pane-main" class="tab-pane active" style="height: calc(100vh - 80px); overflow-y: auto; padding-bottom: 100px;">
+            <section class="panel" style="padding: 50px 30px; max-width: 1000px; margin: 0 auto; margin-top: 40px; text-align: center;">
+                
+                <div style="margin-bottom: 40px;">
+                    <h1 style="font-size: 2.8rem; color: #fff; margin-bottom: 15px; text-shadow: 0 0 20px rgba(168, 85, 247, 0.4);">
+                        Добро пожаловать в DRAFT ORACLE PRO, Дима! 🔮
+                    </h1>
+                    <p style="color: var(--text-dim); font-size: 1.2rem; max-width: 700px; margin: 0 auto; line-height: 1.6;">
+                        Твой ультимативный инструмент для полного контроля над макро-игрой. Анализируй мету Титанов, читай свежие патчноуты и уничтожай врагов на стадии драфта.
+                    </p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; text-align: left;">
+                    <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--line); border-radius: 16px; padding: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px;">🧠</div>
+                        <h3 style="color: #a855f7; margin-bottom: 10px; font-size: 1.4rem;">Умный Драфт</h3>
+                        <p style="color: var(--text-dim); font-size: 0.95rem; line-height: 1.5;">Считывай пики противника и находи идеальные контр-пики на основе актуальной статистики.</p>
+                    </div>
+                    <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--line); border-radius: 16px; padding: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px;">📈</div>
+                        <h3 style="color: #fbbf24; margin-bottom: 10px; font-size: 1.4rem;">Мета Патча</h3>
+                        <p style="color: var(--text-dim); font-size: 0.95rem; line-height: 1.5;">Живые винрейты всех 124 героев в хай-ММР брекете. Отслеживай, кто сейчас имба, а кто мусор.</p>
+                    </div>
+                    <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--line); border-radius: 16px; padding: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                        <div style="font-size: 2.5rem; margin-bottom: 15px;">📰</div>
+                        <h3 style="color: #10b981; margin-bottom: 10px; font-size: 1.4rem;">Инсайды Valve</h3>
+                        <p style="color: var(--text-dim); font-size: 0.95rem; line-height: 1.5;">Полные описания обновлений, эвентов и патчноутов с быстрой подгрузкой картинок прямо в приложении.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- ВКЛАДКА 1: ДРАФТ -->
+        <div id="pane-draft" class="tab-pane">
+            <div class="draft-layout">
+                <aside class="team-panel">
+                    <div class="team-header radiant">
+                        <span class="team-label">СТОРОНА</span>
+                        <h3>Radiant</h3>
+                    </div>
+                    <p class="help-text">Выберите героя в сетке для заполнения слота.</p>
+                    <div class="slots" id="radiant-slots"></div>
+                    <button class="button" id="counter-radiant">Анализ против Radiant</button>
+                </aside>
+
+                <section class="center-panel">
+                    <div class="panel-header">
+                        <div>
+                            <p class="section-kicker">LIVE BOARD</p>
+                            <h2>Реестр всех героев</h2>
+                        </div>
+                        <button class="button button--secondary" id="reset-button">Сбросить драфт</button>
+                    </div>
+ <div class="toolbar">
+                        <input id="search" class="text-input" type="search" placeholder="Поиск героя по имени...">
+                        <select id="rank-filter" class="select-input">
+                            <option value="all">Все ранги</option>
+                            <option value="pro">Pro Tracker</option>
+                            <option value="8">Immortal (Титан)</option>
+                            <option value="7">Divine (Божество)</option>
+                            <option value="6">Ancient (Властелин)</option>
+                            <option value="5">Legend (Легенда)</option>
+                            <option value="4">Archon (Герой)</option>
+                            <option value="3">Crusader (Рыцарь)</option>
+                            <option value="2">Guardian (Страж)</option>
+                            <option value="1">Herald (Рекрут)</option>
+                        </select>
+                    </div>
+
+                    <div class="selection-bar" id="selection-bar" hidden>
+                        <span class="selection-label">Выбран:</span> <strong id="selected-hero-name">—</strong>
+                        <button class="text-button" id="clear-selection" type="button">Отмена</button>
+                    </div>
+
+                    <p class="inline-status" id="status-text" role="status">Инициализация...</p>
+                    
+                    <div class="hero-grid" id="hero-grid" role="list"></div>
+
+                    <div id="oracle-suggestions" class="suggestions-panel" hidden>
+                        <div class="suggestions-header">
+                            <h3>💡 Рекомендации Oracle <span id="suggestions-side"></span></h3>
+                        </div>
+                        <div id="oracle-cards" class="suggestions-cards"></div>
+                    </div>
+                </section>
+
+                <aside class="team-panel">
+                    <div class="team-header dire">
+                        <span class="team-label">СТОРОНА</span>
+                        <h3>Dire</h3>
+                    </div>
+                    <p class="help-text">Слоты вражеской команды для ручного или авто-ввода.</p>
+                    <div class="slots" id="dire-slots"></div>
+                    <button class="button" id="counter-dire">Анализ против Dire</button>
+                </aside>
+            </div>
+        </div>
+
+        <!-- ВКЛАДКА 2: СКАНЕР -->
+        <div id="pane-scanner" class="tab-pane">
+            <section class="panel" style="padding: 40px; text-align: center; max-width: 600px; margin: 50px auto;">
+                <h2 style="font-size: 2rem; margin-bottom: 15px;">📷 Умный Авто-сканер</h2>
+                <p style="color: var(--text-dim); margin-bottom: 30px; line-height: 1.5; font-size: 1.1rem;">Нажмите кнопку ниже, когда находитесь на экране пиков в Dota 2. Скрипт проанализирует экран и автоматически добавит вражеских героев за Dire.</p>
+                <button class="button" id="scan-button" style="font-size: 1.2rem; padding: 18px 40px; border-radius: 12px; max-width: 350px;">Сканировать экран Dota 2</button>
+            </section>
+        </div>
+
+        <!-- ВКЛАДКА 3: ПРОФИЛЬ -->
+        <div id="pane-profile" class="tab-pane">
+            <section class="panel" style="padding: 30px; max-width: 800px; margin: 0 auto;">
+                <h2>👤 Профиль игрока</h2>
+                <form id="player-form" style="display: flex; gap: 15px; margin-bottom: 20px; margin-top: 20px;">
+                    <input id="player-id" class="text-input" type="text" placeholder="Введите Steam ID (например, 123456789) или ссылку на профиль..." required style="flex-grow: 1;">
+                    <button type="submit" class="button" id="profile-button" style="width: auto; padding: 0 30px;">Найти</button>
+                </form>
+                <p class="inline-status" id="player-status"></p>
+
+                <div id="player-profile" style="display: none; margin-top: 30px;">
+                    <div style="display: flex; align-items: center; gap: 25px; margin-bottom: 35px; background: rgba(0,0,0,0.3); padding: 25px; border-radius: 12px; border: 1px solid var(--line);">
+                        <img id="p-avatar" src="" alt="Avatar" style="width: 90px; height: 90px; border-radius: 12px; border: 2px solid var(--violet); box-shadow: 0 0 15px rgba(139, 92, 246, 0.4);">
+                        <div>
+                            <h3 id="p-name" style="font-size: 1.8rem; margin: 0 0 10px 0; color: #fff;">Игрок</h3>
+                            <div style="display: flex; gap: 20px; color: var(--text-dim); font-size: 1rem; flex-wrap: wrap;">
+                                <span style="background: var(--bg-main); padding: 5px 12px; border-radius: 8px;">🏅 Ранг: <strong id="p-rank" style="color: #60a5fa;">—</strong></span>
+                                <span style="background: var(--bg-main); padding: 5px 12px; border-radius: 8px;">🏆 MMR: <strong id="p-mmr" style="color: white;">—</strong></span>
+                                <span style="background: var(--bg-main); padding: 5px 12px; border-radius: 8px;">📈 Winrate: <strong id="p-winrate" style="color: #a3e635;">—</strong></span>
+                                <span style="background: var(--bg-main); padding: 5px 12px; border-radius: 8px;">🎮 Игр: <strong id="p-matches" style="color: white;">—</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                    <h4 style="margin-bottom: 15px; color: var(--text-dim); font-size: 1.1rem;">Топ сигнатурных героев:</h4>
+                    <div id="signature-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 15px;"></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ВКЛАДКА 4: СБОРКИ -->
+        <div id="pane-builds" class="tab-pane">
+            <section class="panel" style="padding: 30px; max-width: 1000px; margin: 0 auto;">
+                <div class="command-header">
+                    <div>
+                        <p class="section-kicker">Itemisation</p>
+                        <h2 style="margin-top: 5px; font-size: 1.6rem; color: #fff;">Адаптивные сборки предметов</h2>
+                    </div>
+                </div>
+
+                <div class="build-selectors" style="display: grid; grid-template-columns: 1fr 2fr; gap: 25px; margin-bottom: 25px; margin-top: 25px;">
+                    <div class="my-hero-select" style="background: rgba(139, 92, 246, 0.05); padding: 20px; border-radius: 12px; border: 1px solid var(--violet);">
+                        <label class="field-label" style="color: var(--violet); display: block; margin-bottom: 12px; font-weight: 600;">Мой герой</label>
+                        <div id="build-my-hero" class="draft-slot" style="margin: 0 auto; width: 100%; height: 85px; cursor: pointer; background: var(--bg-main);">
+                            <span class="slot-copy"><span class="slot-placeholder">Перетащите героя</span></span>
+                        </div>
+                    </div>
+
+                    <div class="enemy-draft-select" style="background: rgba(0,0,0,0.2); padding: 20px; border-radius: 12px; border: 1px solid var(--line);">
+                        <label class="field-label" style="color: #ff4c4c; display: block; margin-bottom: 12px; font-weight: 600;">Вражеский пик (для анализа контр-предметов)</label>
+                        <div class="slots" id="build-enemy-slots" style="display: flex; flex-direction: row; gap: 12px; margin: 0;"></div>
+                    </div>
+                </div>
+
+                <div style="background: rgba(0,0,0,0.2); padding: 20px; border-radius: 12px; border: 1px solid var(--line); margin-bottom: 30px;">
+                    <div class="toolbar" style="margin-bottom: 15px;">
+                        <input id="build-search" class="text-input" type="search" placeholder="Поиск героя (выберите тут и кликните по пустому слоту выше)...">
+                    </div>
+                    <div class="selection-bar" id="build-selection-bar" hidden style="margin-bottom: 20px;">
+                        <span class="selection-label">Выбран:</span> <strong id="build-selected-hero-name">—</strong>
+                        <button class="text-button" id="build-clear-selection" type="button">Отмена</button>
+                    </div>
+                    <div class="hero-grid" id="build-hero-grid" role="list" style="max-height: 260px; overflow-y: auto;"></div>
+                </div>
+
+                <button class="button" id="generate-build-btn" style="width: 100%; margin-bottom: 30px; font-size: 1.1rem; padding: 15px;">Сгенерировать сборку</button>
+                <p class="inline-status" id="build-status-text" role="status"></p>
+
+                <div id="build-result-container" style="display: none;">
+                    <div class="build-stage">
+                        <h4 style="color: #a3e635; border-bottom: 1px solid rgba(163, 230, 53, 0.2); padding-bottom: 8px;">🌱 Стартовый закуп и Лайнинг</h4>
+                        <div id="build-stage-early" class="item-grid"></div>
+                    </div>
+                    
+                    <div class="build-stage" style="margin-top: 25px;">
+                        <h4 style="color: #60a5fa; border-bottom: 1px solid rgba(96, 165, 250, 0.2); padding-bottom: 8px;">⚔️ Мидгейм (Core)</h4>
+                        <div id="build-stage-mid" class="item-grid"></div>
+                    </div>
+                    
+                    <div class="build-stage" style="margin-top: 25px;">
+                        <h4 style="color: #c084fc; border-bottom: 1px solid rgba(192, 132, 252, 0.2); padding-bottom: 8px;">👑 Лейт (Финальные слоты)</h4>
+                        <div id="build-stage-late" class="item-grid"></div>
+                    </div>
+                    
+                    <div class="build-stage" style="margin-top: 25px;">
+                        <h4 style="color: #cbd5e1; border-bottom: 1px solid rgba(203, 213, 225, 0.2); padding-bottom: 8px;">🔄 По ситуации (Опционально)</h4>
+                        <div id="build-stage-extensions" class="item-grid"></div>
+                    </div>
+
+                    <div class="build-stage" style="margin-top: 30px; background: rgba(255, 165, 0, 0.05); padding: 20px; border-radius: 10px; border: 1px dashed orange;">
+                        <h4 style="color: orange; margin-bottom: 15px; font-size: 1.05rem;">⚠️ Умные контр-предметы (Анализ пика)</h4>
+                        <div id="build-stage-situational" style="display: flex; flex-direction: column; gap: 12px;"></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    <!-- ВКЛАДКА 5: МЕТА ГЕРОЕВ -->
+        <div id="pane-meta" class="tab-pane" style="height: calc(100vh - 80px); overflow-y: auto; padding-bottom: 100px;">
+            <section class="panel" style="padding: 30px; max-width: 1200px; margin: 0 auto; margin-top: 20px;">
+                <div class="command-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;">
+                    <div>
+                        <p class="section-kicker">Immortal Bracket</p>
+                        <h2 style="margin-top: 5px; font-size: 1.6rem; color: #fff;">Винрейт всех героев (Титаны)</h2>
+                    </div>
+                </div>
+                <div id="meta-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 15px;"></div>
+            </section>
+        </div>
+
+        <!-- ВКЛАДКА 6: НОВОСТИ -->
+        <div id="pane-news" class="tab-pane" style="height: calc(100vh - 80px); overflow-y: auto; padding-bottom: 100px;">
+            <section class="panel" style="padding: 30px; max-width: 900px; margin: 0 auto; margin-top: 20px;">
+                <div class="command-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;">
+                    <div>
+                        <p class="section-kicker">Steam API</p>
+                        <h2 style="margin-top: 5px; font-size: 1.6rem; color: #fff;">Свежие новости и патчи</h2>
+                    </div>
+                </div>
+                <div id="news-container" style="display: flex; flex-direction: column; gap: 20px;"></div>
+            </section>
+        </div>
+
+    <script src="app.js"></script>
+<!-- МОДАЛЬНОЕ ОКНО ДЛЯ НОВОСТЕЙ (Вставлять перед </body>) -->
+    <div id="news-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 9999; align-items: center; justify-content: center; backdrop-filter: blur(5px);">
+        <div style="background: #11111b; border: 1px solid var(--line); border-radius: 12px; width: 85%; max-width: 800px; max-height: 85vh; display: flex; flex-direction: column; box-shadow: 0 10px 30px rgba(0,0,0,0.8);">
+            <div style="padding: 20px 25px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; background: #181825; border-radius: 12px 12px 0 0;">
+                <h2 id="modal-title" style="margin: 0; font-size: 1.3rem; color: #fff;">Заголовок</h2>
+                <button id="close-modal-btn" style="background: transparent; border: none; color: #a1a1aa; font-size: 2rem; cursor: pointer; line-height: 1;">&times;</button>
+            </div>
+            <div id="modal-body" style="padding: 25px; overflow-y: auto; color: #d4d4d8; font-size: 1rem; line-height: 1.7;">
+                <!-- Текст загрузится сюда -->
+            </div>
+        </div>
+    </div>
+</body>
+</html>
